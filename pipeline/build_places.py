@@ -51,14 +51,22 @@ for e in json.load(open(D('build', 'lists.json'))):
         blurb=e['blurb'] if len(e['blurb']) >= 45 and not e['blurb'].startswith(name) else '', source=dict(kind='lista', source=e['source'], label=e['list'] + (f" – plats {e['rank']}" if e['rank'] else ''), rank=e['rank'], url=e['url']))
 for n in NEWS:
     add(n['name'], cat=n['cat'], addr=n['addr'], area=n['area'], blurb=n['blurb'])
+DISC_PRICE = {}
+if os.path.exists(D('data', 'discovered.json')):
+    for d in json.load(open(D('data', 'discovered.json'))):
+        if not d.get('name') or not d.get('addr'): continue
+        src = (d.get('sources') or [{}])[0]
+        add(d['name'], cat=d.get('cat') if d.get('cat') in CATS else 'middag', addr=d['addr'], area=d.get('area', ''), blurb=d.get('blurb', ''),
+            source=dict(kind='upptäckt', source='AI-genomgång', label=f"hittad {d.get('found', '')} via {src.get('source', 'nyheterna')}", rank=None, url=src.get('link', '')))
+        if d.get('price') in (1, 2, 3, 4): DISC_PRICE[d['name']] = (d['price'], d.get('price_src') or 'Uppskattat')
 for name, (cat, pr, area) in MINE_EXTRA.items():
     add(name, cat=cat, area=area)
 for name, (st, note) in MINE.items():
     p = add(name); p['status'] = st; p['note'] = note
 for p in places.values():
     p['aliases'] = ALIASES.get(p['name'], [])
-    if p['name'] in PRICE:
-        p['price'], p['price_src'] = PRICE[p['name']]; p['price_est'] = p['price_src'].startswith('Uppskattat')
+    if p['name'] in PRICE or p['name'] in DISC_PRICE:
+        p['price'], p['price_src'] = PRICE.get(p['name']) or DISC_PRICE[p['name']]; p['price_est'] = p['price_src'].startswith('Uppskattat')
     if p['price'] is not None and not p['price_src']: p['price_est'] = True
     if p['price'] is None: p['price'], p['price_est'] = {'street':1,'cafe':1,'lunch':2,'middag':3,'lyx':4,'bar':2}[p['cat'] or 'middag'], True
 

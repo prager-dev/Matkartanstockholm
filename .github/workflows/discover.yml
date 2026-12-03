@@ -1,0 +1,70 @@
+name: AI-genomgång av nya ställen
+
+on:
+  schedule:
+    - cron: '23 3 * * 1'    # måndagar ca 04:23 svensk tid; körs bara var VECKOR:e vecka
+  workflow_dispatch:         # kör manuellt när du vill
+
+env:
+  VECKOR: 2                  # 1 = varje vecka, 2 = varannan vecka, 4 = ungefär en gång i månaden
+
+permissions:
+  contents: write
+  id-token: write
+  actions: write
+
+concurrency:
+  group: matkartan
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Är det rätt vecka?
+        id: week
+        run: |
+          W=$((10#$(date +%V)))
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ $((W % VECKOR)) -ne 0 ]; then
+            echo "Vecka $W – hoppar över (kör var $VECKOR:e vecka)"; echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.week.outputs.run == 'true'
+      - uses: actions/setup-python@v5
+        if: steps.week.outputs.run == 'true'
+        with:
+          python-version: '3.12'
+
+      - name: Samla de senaste veckornas matrubriker
+        if: steps.week.outputs.run == 'true'
+        run: python3 pipeline/collect.py data/mentions.json
+
+      - name: Låt Claude hitta nya ställen
+        if: steps.week.outputs.run == 'true'
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: |
+            Följ instruktionerna i pipeline/discover_prompt.md.
+          claude_args: |
+            --max-turns 40
+            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
+
+      - name: Kontrollera att filen går att läsa
+        if: steps.week.outputs.run == 'true'
+        run: python3 -c "import json; d=json.load(open('data/discovered.json')); print(len(d), 'upptäckta ställen totalt')"
+
+      - name: Spara och starta ombyggnad av kartan
+        if: steps.week.outputs.run == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "matkartan-bot"
+          git config user.email "matkartan-bot@users.noreply.github.com"
+          git add data/mentions.json data/discovered.json
+          git diff --cached --quiet || git commit -m "AI-genomgång $(date +%F)"
+          git push
+          gh workflow run update.yml --ref main

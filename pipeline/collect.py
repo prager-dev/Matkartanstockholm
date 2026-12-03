@@ -30,5 +30,8 @@ for q in QUERIES:
         except Exception: date = ''
         db.append({'title': title, 'source': src, 'date': date, 'link': link, 'query': q}); seen.add(link); new += 1
     time.sleep(1)
+import datetime as dt
+cut = (dt.date.today() - dt.timedelta(days=180)).isoformat()
+db = [m for m in db if not m['date'] or m['date'] >= cut]
 json.dump(db, open(out, 'w'), ensure_ascii=False, indent=0)
 print('nya', new, 'totalt', len(db))
