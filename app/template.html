@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matkartan Stockholm</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>/*LEAFLETCSS*/</style>
+<style>
+/* VOICE: en personlig matguide – rak, aptitlig, lite kaxig; inga utfyllnadsord.
+   IDEA: en egenritad stadskarta över Stockholm, som en vikt krogkarta med prislappar på varje ställe.
+   PICTURE: kartan själv – vatten, öar och parker ritade ur OpenStreetMap, med pratbubblor för varje krog.
+   COLOUR and TYPE: Saltsjöblått vatten, ljus granit som land, tomatröd accent för det som trendar; Figtree i fyra storlekar.
+   LAYOUT: Airbnb-mönstret – filterrad överst, lista till vänster, karta till höger; på mobil karta överst och lista under. */
+:root{color-scheme:light dark;
+ --bg:light-dark(#ffffff,#14171a);--ink:light-dark(#17191c,#eef0f2);--mute:light-dark(#5f666d,#a2a9b0);--line:light-dark(#e3e5e8,#2b3036);
+ --card:light-dark(#ffffff,#1b1f23);--chip:light-dark(#f2f3f5,#232830);--acc:#e2462c;--acc-ink:#fff;--sel:light-dark(#17191c,#f4f5f6);--sel-ink:light-dark(#fff,#14171a);
+ --ok:light-dark(#1d7a46,#5fd08f);--want:light-dark(#8a5a00,#f0bf5a);
+ --land:light-dark(#efeeea,#1f2326);--water:light-dark(#a9cfe0,#0f2d3d);--park:light-dark(#d4e6c8,#1f3326);--road:light-dark(#ffffff,#3a4047);--road2:light-dark(#fbfbfa,#30353b);--roadc:light-dark(#d9d7d0,#2a2f34)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow:hidden;display:flex;flex-direction:column}
+button,input,select{font:inherit;color:inherit}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:12px max(2vw,14px);border-bottom:1px solid var(--line)}
+h1{font-size:22px;line-height:1.05;margin:0;font-weight:800;letter-spacing:-.01em;white-space:nowrap}
+h1 span{color:var(--acc)}
+.upd{font-size:13px;color:var(--mute)}
+.search{flex:1 1 220px;max-width:340px;display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:0 14px;height:44px;background:var(--card)}
+.search input{border:0;outline:0;background:none;width:100%;font-size:16px}
+.search:focus-within{outline:2px solid var(--ink);outline-offset:1px}
+.filters{display:flex;gap:8px;overflow-x:auto;padding:10px max(2vw,14px);border-bottom:1px solid var(--line);scrollbar-width:none}
+.filters::-webkit-scrollbar{display:none}
+.chip{flex:none;height:40px;padding:0 15px;border-radius:999px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:15px;font-weight:500;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--sel);color:var(--sel-ink);border-color:var(--sel)}
+.chip:focus-visible,.card:focus-visible,.btn:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.sep{flex:none;width:1px;background:var(--line);margin:4px 4px}
+.price b{font-weight:700}.price i{font-style:normal;opacity:.35}
+main{flex:1;display:grid;grid-template-columns:minmax(0,min(560px,46%)) minmax(0,1fr);min-height:0}
+#list{overflow-y:auto;padding:14px max(2vw,14px) 40px}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.count{font-size:15px;font-weight:600}
+.bar select{height:40px;border-radius:10px;border:1px solid var(--line);background:var(--card);padding:0 10px;font-size:15px}
+label.follow{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mute);cursor:pointer}
+label.follow input{width:18px;height:18px;accent-color:var(--ink)}
+.card{display:block;width:100%;text-align:start;border:1px solid var(--line);background:var(--card);border-radius:16px;padding:14px 16px;margin-bottom:10px;cursor:pointer;transition:border-color .15s}
+.card:hover,.card.hl{border-color:var(--ink)}
+.card.open{border-color:var(--ink);box-shadow:0 6px 24px rgba(0,0,0,.10)}
+.top{display:flex;gap:12px;align-items:flex-start}
+.score{flex:none;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--chip);font-weight:800;font-size:20px;line-height:1}
+.score small{display:block;font-size:11px;font-weight:600;color:var(--mute);margin-top:2px}
+.hot .score{background:var(--acc);color:var(--acc-ink)}.hot .score small{color:inherit;opacity:.85}
+.nm{font-size:18px;font-weight:700;line-height:1.2;margin:2px 0}
+.meta{font-size:14px;color:var(--mute)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tag{font-size:13px;font-weight:600;padding:2px 9px;border-radius:999px;background:var(--chip);white-space:nowrap}
+.tag.t{background:var(--acc);color:#fff}.tag.ok{color:var(--ok)}.tag.want{color:var(--want)}
+.blurb{font-size:15px;margin:8px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.open .blurb{-webkit-line-clamp:unset}
+.more{display:none;margin-top:12px;border-top:1px solid var(--line);padding-top:12px;font-size:14px}
+.open .more{display:block}
+.more h4{font-size:13px;margin:10px 0 4px;color:var(--mute);font-weight:600}
+.more ul{margin:0;padding:0;list-style:none}
+.more li{padding:4px 0;border-bottom:1px dashed var(--line)}
+.more li:last-child{border:0}
+.more a{color:inherit;text-underline-offset:3px}
+.more .d{color:var(--mute);white-space:nowrap}
+.note{background:var(--chip);border-radius:10px;padding:8px 10px;margin-top:8px}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.btn{height:40px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);cursor:pointer;font-size:14px;font-weight:600}
+.btn[aria-pressed=true]{background:var(--sel);color:var(--sel-ink);border-color:var(--sel)}
+.empty{padding:30px 6px;color:var(--mute)}
+.unplaced{font-size:13px;color:var(--mute);margin:18px 2px}
+#mapwrap{position:relative;min-height:0}
+#map{position:absolute;inset:0;background:var(--water)}
+.leaflet-container{font:inherit;background:var(--water)}
+.pin{transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:4px;white-space:nowrap;background:var(--card);color:var(--ink);font-size:13px;font-weight:700;padding:4px 9px;border-radius:999px;box-shadow:0 1px 4px rgba(0,0,0,.28);border:1px solid var(--line);cursor:pointer;transition:transform .12s}
+.pin .dot{width:8px;height:8px;border-radius:50%;background:var(--mute)}
+.pin.hot .dot{background:var(--acc)}.pin.ok .dot{background:var(--ok)}.pin.want .dot{background:var(--want)}
+.pin.sel,.pin:hover{background:var(--sel);color:var(--sel-ink);border-color:var(--sel);transform:translate(-50%,-50%) scale(1.08);z-index:1000}
+.leaflet-marker-icon.pinicon{background:none;border:0;width:0!important;height:0!important}
+.pin.mini{padding:4px;gap:0}.pin.mini .lbl{display:none}.pin.mini .dot{width:9px;height:9px}
+.legend{position:absolute;right:10px;bottom:22px;z-index:500;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:13px;display:flex;gap:12px;flex-wrap:wrap;box-shadow:0 1px 6px rgba(0,0,0,.12)}
+.legend span{display:inline-flex;align-items:center;gap:5px}.legend i{width:9px;height:9px;border-radius:50%;display:inline-block}
+.leaflet-control-attribution{font-size:11px;background:color-mix(in srgb,var(--card) 85%,transparent)!important;color:var(--mute)}
+.leaflet-control-attribution a{color:inherit}
+.leaflet-bar a{background:var(--card);color:var(--ink);border-color:var(--line)}
+#loading{position:absolute;inset:0;display:grid;place-items:center;z-index:600;color:var(--ink);font-weight:600;pointer-events:none}
+details.how{margin-top:20px;font-size:14px;color:var(--mute)}
+details.how summary{cursor:pointer;font-weight:600;color:var(--ink);min-height:32px}
+@media(max-width:760px){
+ body{overflow:auto;display:block}
+ header{gap:8px}.search{max-width:none;order:3;flex-basis:100%}
+ main{display:flex;flex-direction:column}
+ #mapwrap{order:-1;height:46vh;position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line)}
+ #list{overflow:visible}
+ .legend{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+ <h1>Mat<span>kartan</span> Stockholm</h1>
+ <div class="upd" id="upd">Laddar…</div>
+ <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Sök ställe, område eller rätt" aria-label="Sök"></label>
+</header>
+<nav class="filters" id="filters" aria-label="Filter"></nav>
+<main>
+ <section id="list" aria-live="polite">
+  <div class="bar">
+   <div class="count" id="count"></div>
+   <label class="follow"><input type="checkbox" id="follow" checked> Visa bara det som syns på kartan</label>
+   <select id="sort" aria-label="Sortera">
+    <option value="score">Mest omtalat</option><option value="trend">Trendar nu</option><option value="cheap">Billigast först</option><option value="lux">Dyrast först</option><option value="name">A–Ö</option>
+   </select>
+  </div>
+  <div id="cards"></div>
+  <div class="unplaced" id="unplaced"></div>
+  <details class="how"><summary>Hur räknas poängen?</summary>
+   <p><b>Hype (0–100)</b> väger ihop två saker: om stället finns med på kurerade listor (Time Out 2026 – bättre placering ger mer) och hur många olika medier som skrivit om det de senaste 120 dagarna (Google Nyheter, där namnet måste stå i rubriken). Antal unika källor väger tyngre än antal artiklar, så en enskild flitig sajt kan inte blåsa upp ett ställe.</p>
+   <p><b>Trendar</b> betyder minst två omnämnanden de senaste 30 dagarna och att de flesta omnämnandena är nya. Google-betyg används inte alls.</p>
+   <p>Dina markeringar (Testat / Vill testa) sparas i den här webbläsaren. Prisnivå per person för en vanlig middag med dryck (lunch för lunchställen): <span class="price"><b>kr</b></span> under 250 kr, <span class="price"><b>kr kr</b></span> 250–600, <span class="price"><b>kr kr kr</b></span> 600–1 200, <span class="price"><b>kr kr kr kr</b></span> över 1 200 kr. Nivån räknas fram ur Time Outs prisuppgifter där de finns, annars Michelin eller Thatsup. Pris markerat ≈ är uppskattat – öppna kortet för att se underlaget.</p>
+  </details>
+ </section>
+ <section id="mapwrap" aria-label="Karta">
+  <div id="map"></div><div id="loading">Ritar kartan…</div>
+  <div class="legend"><span><i style="background:var(--acc)"></i>Trendar</span><span><i style="background:var(--ok)"></i>Testat</span><span><i style="background:var(--want)"></i>Vill testa</span><span><i style="background:var(--mute)"></i>Övriga</span></div>
+ </section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store = { get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+                set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+const PRICE = n => '<span class="price">' + [1,2,3,4].map(i => i <= n ? '<b>kr</b>' : '<i>kr</i>').join(' ') + '</span>';
+const fmtDate = d => { if (!d) return ''; const [y, m, dd] = d.split('-').map(Number); return dd + ' ' + ['jan','feb','mar','apr','maj','jun','jul','aug','sep','okt','nov','dec'][m-1]; };
+
+let DATA = null, places = [], map = null, markers = {}, openId = null;
+const st = { cat: store.get('mk.cat', 'alla'), prices: new Set(store.get('mk.prices', [])), mine: store.get('mk.mine', 'alla'), q: '', sort: store.get('mk.sort', 'score'), follow: store.get('mk.follow', true) };
+const mineOverride = store.get('mk.status', {});
+const statusOf = p => (p.id in mineOverride ? mineOverride[p.id] : p.status) || null;
+
+function renderFilters() {
+  const cats = [['alla', 'Alla']].concat(Object.entries(DATA.cats));
+  const mine = [['alla', 'Alla ställen'], ['trend', 'Trendar nu'], ['want', 'Vill testa'], ['tested', 'Testat']];
+  $('#filters').innerHTML =
+    cats.map(([k, v]) => `<button class="chip" data-cat="${k}" aria-pressed="${st.cat === k}">${esc(v)}</button>`).join('') +
+    '<span class="sep"></span>' +
+    [1,2,3,4].map(n => `<button class="chip" data-price="${n}" aria-pressed="${st.prices.has(n)}" aria-label="Prisnivå ${n}">${'kr '.repeat(n).trim()}</button>`).join('') +
+    '<span class="sep"></span>' +
+    mine.map(([k, v]) => `<button class="chip" data-mine="${k}" aria-pressed="${st.mine === k}">${esc(v)}</button>`).join('');
+}
+function match(p) {
+  if (st.cat !== 'alla' && p.cat !== st.cat) return false;
+  if (st.prices.size && !st.prices.has(p.price)) return false;
+  const s = statusOf(p);
+  if (st.mine === 'trend' && !p.trending) return false;
+  if ((st.mine === 'want' || st.mine === 'tested') && s !== st.mine) return false;
+  if (st.q) { const h = (p.name + ' ' + p.area + ' ' + p.addr + ' ' + p.blurb + ' ' + (DATA.cats[p.cat] || '') + ' ' + p.note).toLowerCase(); if (!h.includes(st.q)) return false; }
+  return true;
+}
+const sorters = { score: (a, b) => b.score - a.score, trend: (a, b) => (b.m30 - a.m30) || (b.m120 - a.m120) || (b.score - a.score),
+  cheap: (a, b) => a.price - b.price || b.score - a.score, lux: (a, b) => b.price - a.price || b.score - a.score, name: (a, b) => a.name.localeCompare(b.name, 'sv') };
+
+function card(p) {
+  const s = statusOf(p), cls = ['card', p.trending ? 'hot' : '', openId === p.id ? 'open' : ''].join(' ');
+  const tags = [p.trending ? '<span class="tag t">Trendar</span>' : '', s === 'tested' ? '<span class="tag ok">Testat</span>' : '', s === 'want' ? '<span class="tag want">Vill testa</span>' : '',
+    p.m120 ? `<span class="tag">${p.m120} i media · ${p.msrc} källor</span>` : '',
+    ...p.sources.filter(x => x.kind === 'lista').slice(0, 2).map(x => `<span class="tag">${esc(x.source)}: ${esc(x.label.replace(/ 2026/, ''))}</span>`)].join('');
+  const news = p.news.map(n => `<li><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.title)}</a> <span class="d">· ${esc(n.source)} · ${fmtDate(n.date)}</span></li>`).join('');
+  const lists = p.sources.map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source)} – ${esc(x.label)}</a></li>`).join('');
+  return `<article class="${cls}" tabindex="0" data-id="${esc(p.id)}" aria-expanded="${openId === p.id}">
+   <div class="top"><div class="score" title="Hype-poäng">${p.score}<small>hype</small></div>
+    <div><div class="nm">${esc(p.name)}</div>
+     <div class="meta">${esc(DATA.cats[p.cat] || '')}${p.area ? ' · ' + esc(p.area) : ''} · ${PRICE(p.price)}${p.price_est ? ' ≈' : ''}</div></div></div>
+   ${p.blurb ? `<p class="blurb">${esc(p.blurb)}</p>` : ''}
+   ${p.note ? `<div class="note">${esc(p.note)}</div>` : ''}
+   <div class="tags">${tags}</div>
+   <div class="more">
+    ${p.addr ? `<div><b>Adress:</b> ${esc(p.addr)}${p.loc === 'osm-osäker' || p.loc === 'adress' && !p.sources.length ? ' (kontrollera position)' : ''}</div>` : ''}
+    <div><b>Pris:</b> ${PRICE(p.price)}${p.price_src ? ' – ' + esc(p.price_src) : ' – uppskattat utifrån typ av ställe'}</div>
+    ${p.web ? `<div><a href="${esc(p.web)}" target="_blank" rel="noopener">Hemsida</a></div>` : ''}
+    ${lists ? `<h4>Finns på listor</h4><ul>${lists}</ul>` : ''}
+    ${news ? `<h4>Senast i media</h4><ul>${news}</ul>` : (p.sources.length ? '' : '<h4>Senast i media</h4><div class="meta">Inga omnämnanden i nyheterna de senaste 120 dagarna.</div>')}
+    <div class="acts"><button class="btn" data-set="tested" aria-pressed="${s === 'tested'}">Testat</button><button class="btn" data-set="want" aria-pressed="${s === 'want'}">Vill testa</button>
+     ${p.lat ? '<button class="btn" data-fly="1">Visa på kartan</button>' : ''}</div>
+   </div></article>`;
+}
+function render() {
+  const all = places.filter(match).sort(sorters[st.sort]);
+  const b = map && map.getBounds().pad(-0.02);
+  const shown = st.follow && b ? all.filter(p => p.lat && b.contains([p.lat, p.lon])) : all;
+  $('#count').textContent = `${shown.length} ställen` + (st.follow && shown.length < all.length ? ` i kartvyn (av ${all.length})` : '');
+  $('#cards').innerHTML = shown.length ? shown.map(card).join('') : '<div class="empty">Inget matchar här. Zooma ut, flytta kartan eller ta bort ett filter.</div>';
+  const un = all.filter(p => !p.lat);
+  $('#unplaced').textContent = un.length ? `Saknar position på kartan: ${un.map(p => p.name).join(', ')}.` : '';
+  const vis = new Set(all.map(p => p.id));
+  for (const p of places) { const m = markers[p.id]; if (!m) continue;
+    const on = vis.has(p.id); if (on && !map.hasLayer(m)) m.addTo(map); if (!on && map.hasLayer(m)) m.remove();
+    const s = statusOf(p); m.setIcon(icon(p, s)); }
+}
+function icon(p, s) {
+  const z = map ? map.getZoom() : 13, sel = openId === p.id;
+  const big = sel || z >= 16 || (z >= 15 && p.score >= 40) || (z >= 14 && (p.score >= 62 || s || p.trending)) || (z >= 13 && (p.score >= 80 || p.trending || s));
+  const c = ['pin', big ? '' : 'mini', p.trending ? 'hot' : '', s === 'tested' ? 'ok' : '', s === 'want' ? 'want' : '', sel ? 'sel' : ''].join(' ');
+  return L.divIcon({ className: 'pinicon', html: `<div class="${c}"><span class="dot"></span><span class="lbl">${esc(p.name)}</span></div>`, iconSize: [0, 0] });
+}
+function save() { store.set('mk.cat', st.cat); store.set('mk.prices', [...st.prices]); store.set('mk.mine', st.mine); store.set('mk.sort', st.sort); store.set('mk.follow', st.follow); }
+
+$('#filters').addEventListener('click', e => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  if (b.dataset.cat) st.cat = b.dataset.cat;
+  if (b.dataset.price) { const n = +b.dataset.price; st.prices.has(n) ? st.prices.delete(n) : st.prices.add(n); }
+  if (b.dataset.mine) st.mine = b.dataset.mine;
+  save(); renderFilters(); render();
+});
+$('#q').addEventListener('input', e => { st.q = e.target.value.trim().toLowerCase(); render(); });
+$('#sort').addEventListener('change', e => { st.sort = e.target.value; save(); render(); });
+$('#follow').addEventListener('change', e => { st.follow = e.target.checked; save(); render(); });
+function openCard(id, fly) {
+  openId = openId === id && !fly ? null : id; render();
+  const el = document.querySelector(`.card[data-id="${CSS.escape(id)}"]`); if (el) el.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+}
+$('#cards').addEventListener('click', e => {
+  const c = e.target.closest('.card'); if (!c || e.target.closest('a')) return;
+  const id = c.dataset.id, p = places.find(x => x.id === id);
+  const set = e.target.closest('[data-set]');
+  if (set) { const v = set.dataset.set; mineOverride[id] = statusOf(p) === v ? '' : v; store.set('mk.status', mineOverride); render(); return; }
+  if (e.target.closest('[data-fly]')) { map.flyTo([p.lat, p.lon], Math.max(map.getZoom(), 15), { duration: .6 }); return; }
+  openId = openId === id ? null : id; render();
+});
+$('#cards').addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('card')) { e.preventDefault(); e.target.click(); } });
+$('#cards').addEventListener('mouseover', e => { const c = e.target.closest('.card'); document.querySelectorAll('.pin.sel-h').forEach(x => x.classList.remove('sel-h', 'sel'));
+  if (c && markers[c.dataset.id]) { const el = markers[c.dataset.id].getElement()?.firstChild; if (el && !el.classList.contains('sel')) el.classList.add('sel', 'sel-h'); markers[c.dataset.id].setZIndexOffset(1000); } });
+
+const probe = document.createElement('i'); probe.style.display = 'none'; document.body.appendChild(probe);
+function css(v) { probe.style.color = `var(${v})`; return getComputedStyle(probe).color; }
+function initMap(base) {
+  map = L.map('map', { preferCanvas: true, zoomControl: true, minZoom: 11, maxZoom: 18, maxBounds: [[59.20, 17.80], [59.45, 18.30]], attributionControl: true }).setView([59.332, 18.065], 13);
+  map.attributionControl.setPrefix(false).addAttribution('Karta: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>-bidragsgivare');
+  const land = L.rectangle([[59.20, 17.80], [59.45, 18.30]], { stroke: false, fillOpacity: 1, interactive: false }).addTo(map);
+  const layers = { land, water: L.geoJSON(base.water, { interactive: false }).addTo(map), parks: L.geoJSON(base.parks, { interactive: false }).addTo(map) };
+  const r3 = L.geoJSON(base.roads3, { interactive: false }), r2 = L.geoJSON(base.roads2, { interactive: false }).addTo(map), r1 = L.geoJSON(base.roads1, { interactive: false }).addTo(map);
+  layers.r1 = r1; layers.r2 = r2; layers.r3 = r3;
+  layers.parks.bringToFront(); layers.water.bringToFront();
+  const paint = () => {
+    land.setStyle({ fillColor: css('--land') });
+    layers.water.setStyle({ stroke: false, fillColor: css('--water'), fillOpacity: 1 });
+    layers.parks.setStyle({ stroke: false, fillColor: css('--park'), fillOpacity: 1 });
+    const z = map.getZoom();
+    r3.setStyle({ color: css('--road2'), weight: z >= 16 ? 4 : z >= 15 ? 2.5 : 1.5, opacity: 1 });
+    r2.setStyle({ color: css('--road'), weight: z >= 15 ? 6 : z >= 13 ? 3.5 : 2, opacity: 1 });
+    r1.setStyle({ color: css('--road'), weight: z >= 15 ? 8 : z >= 13 ? 5 : 3, opacity: 1 });
+  };
+  const roadVis = () => { if (map.getZoom() >= 14) { if (!map.hasLayer(r3)) { r3.addTo(map); r2.bringToFront(); r1.bringToFront(); } } else if (map.hasLayer(r3)) r3.remove(); };
+  paint(); roadVis();
+  map.on('zoomend', () => { roadVis(); paint(); if (!st.follow) render(); });
+  const mo = new MutationObserver(paint); mo.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', paint);
+  for (const p of places) if (p.lat) {
+    const m = L.marker([p.lat, p.lon], { icon: icon(p, statusOf(p)), riseOnHover: true, keyboard: false, zIndexOffset: Math.round(p.score) });
+    m.on('click', () => openCard(p.id, true)); markers[p.id] = m;
+  }
+  map.on('moveend', () => { if (st.follow) render(); });
+  $('#loading').remove();
+}
+
+(async () => {
+  try {
+    const [d, base] = await Promise.all([fetch('places.json').then(r => r.json()), fetch('basemap.json').then(r => r.json())]);
+    DATA = d; places = d.places;
+    $('#upd').textContent = `Uppdaterad ${fmtDate(d.updated)} · ${places.length} ställen`;
+    $('#sort').value = st.sort; $('#follow').checked = st.follow;
+    renderFilters(); initMap(base); render();
+  } catch (err) { $('#upd').textContent = 'Kunde inte ladda datan.'; $('#loading').textContent = 'Kunde inte ladda kartan.'; console.error(err); }
+})();
+}
+</script>
+</body>
+</html>

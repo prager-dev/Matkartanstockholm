@@ -1,0 +1,51 @@
+name: Uppdatera matkartan
+
+on:
+  schedule:
+    - cron: '17 4 * * *'   # varje natt ca 05:17 svensk tid
+  workflow_dispatch:        # kör manuellt: Actions -> Uppdatera matkartan -> Run workflow
+  push:
+    branches: [main]
+    paths: ['app/**', 'pipeline/**']
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: matkartan
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Hämta Time Outs topplistor
+        run: python3 pipeline/fetch_lists.py && python3 pipeline/parse_lists.py
+      - name: Räkna omnämnanden, geokoda nya ställen, sätt poäng
+        run: python3 pipeline/build_places.py
+      - name: Bygg appen
+        run: python3 pipeline/build_app.py
+
+      - name: Spara ny data i repot
+        run: |
+          git config user.name "matkartan-bot"
+          git config user.email "matkartan-bot@users.noreply.github.com"
+          git add data build/lists.json
+          git diff --cached --quiet || git commit -m "Daglig uppdatering $(date +%F)"
+          git push
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deploy
+        uses: actions/deploy-pages@v4
