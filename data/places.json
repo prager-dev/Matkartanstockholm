@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-03",
+"updated": "2026-12-04",
 "cats": {
 "street": "Streetfood",
 "cafe": "Café & bageri",
@@ -66,6 +66,110 @@
 "trending": true,
 "score": 100,
 "id": "aira"
+},
+{
+"name": "Ett Hem",
+"cat": "lyx",
+"price": 4,
+"price_src": "Avsmakningsmeny – fine dining",
+"addr": "Sköldungagatan 2",
+"area": "",
+"blurb": "",
+"sources": [
+{
+"kind": "lista",
+"source": "Time Out",
+"label": "25 bästa restaurangerna 2026 – plats 2",
+"rank": 2,
+"url": "https://www.timeout.com/sv/stockholm/restauranger/stockholms-basta-restauranger"
+}
+],
+"status": null,
+"note": "",
+"price_est": false,
+"aliases": [],
+"lat": 59.3455417,
+"lon": 18.0677104,
+"loc": "adress",
+"web": "",
+"news": [
+{
+"title": "Ett Hem utsett till ett av världens 25 mest inflytelserika hotell",
+"source": "Cafe.se",
+"date": "2026-12-03",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMTBVRWtiZ3ZRV2NkaUl6Z1hleG5ld0RiZDExb2wwdG1zaEphVUtMUUlvNGt2enBSb29uaV81Rm1PTE0xbE80SWJmQlJrRzR1alotbGR6UmIxQ2R6Vk1uTGhlSFdNTGhueGFnVU96Tllyam8wdk80ZFBKRkV4bmp0QlNVS2FERVVaWG1OY1owMA?oc=5"
+},
+{
+"title": "Svenska Ett Hem bland världens 25 mest inflytelserika hotell",
+"source": "Fooddayme",
+"date": "2026-12-03",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb1ZaSGxiSlB2eTZpSmlmY1lLbnNWeWh1QmJjMWJfUWQ1dENwYVRyVndsaUl3Y2tPSWJvTFVZbi1kMmY3Y3QyNTlVNWN3WUJNZW9tM0xpTzhBcUlLNXhzbkxKN0dGSE1PcU9mNENkRFl1bkRySmZPcERkcThWaGl3M0JzMjFIQS1wZERBaTVTNnFUNWdRVFUwbW1YZGlDQQ?oc=5"
+},
+{
+"title": "Görvälns Slott får 19,9 av 20 – delar toppen med Ett Hem",
+"source": "Fooddayme",
+"date": "2026-10-02",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQek01X1B2aDBTcU4tdTQ1aGJ3VXJLQzkyVDBKWXoyUlEwUWN5RTNrVUxSTExheDJuQjZaVXFEWnllMDJhLUcwZjA4c0VycDJIZ3VVM1BMR1A0ZlIzNzN2cDZKTWFDc19oeVNUTTdxeDk0dXVFVEI3QW15S1FwOG5CSGl3eDBoRGtYWHdNY1pSbFRxY2dPTUY2ZXhCVWhYQXIwZGE4?oc=5"
+}
+],
+"m30": 2,
+"m120": 3,
+"msrc": 2,
+"trending": true,
+"score": 93,
+"id": "ett-hem"
+},
+{
+"name": "Liv",
+"cat": "middag",
+"price": 3,
+"price_src": "Time Out: Fyrarätters för cirka 700 kronor.",
+"addr": "Södermalmstorg 1",
+"area": "",
+"blurb": "Stjärnkockarna Tommy Myllymäki och Pi Le står bakom flera restauranger, som Bobergs Matsal och Michelinkrogen Aira.",
+"sources": [
+{
+"kind": "lista",
+"source": "Time Out",
+"label": "25 bästa restaurangerna 2026 – plats 12",
+"rank": 12,
+"url": "https://www.timeout.com/sv/stockholm/restauranger/stockholms-basta-restauranger"
+}
+],
+"status": "want",
+"note": "",
+"price_est": false,
+"aliases": [],
+"lat": 59.3201649,
+"lon": 18.0703448,
+"loc": "adress",
+"web": "",
+"news": [
+{
+"title": "Liv säljer kaféet – och sin gård",
+"source": "Sundsvalls Tidning",
+"date": "2026-11-05",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xNzZtWWxRQVR2RFdBVHZpVXhQNXRJMnJYN3N3OGZyN21YWGp0eUNXZm93Smxvd0lWbHVyVTBTQ3o3ZmtTZnNScFl3ZDRsRU9GSmdCdEpQMEdPN3MtSVVvM0FJUU55VklCa3pj?oc=5"
+},
+{
+"title": "Tommy Myllymäkis restaurang Liv bjuder in till jullunch",
+"source": "Cafe.se",
+"date": "2026-10-30",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOX3RzSzFjZ3dvUWhFeHV3TWl5QzZJX0dxcUdJbFdhR3RLV1pyM3UwUlItRDgxMGdYelFOZnhuendReUFWYVBxTk91ZVVMNWZfVEc3bzJfNHNUT1dUMzB5b3FjQmhlMnZGTDJTV00zRU5icDlxVEREV0hqWUZHZE85R0pR?oc=5"
+},
+{
+"title": "Liv: Stjärnkockarnas slink in-ställe blir ett lotteri",
+"source": "Dagens Nyheter",
+"date": "2026-09-25",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcFZWeEtEd3k0WVE3WGdiTTNudE9Pd2E4WU82QlZ4a21tSmtzaEtEc1RQdFRmdmYzRGVWZzJQZGUxNEJDeC1xRU8zd2k4Rmd3clctS2QtWlBVMlE1RlpkYkk0VE5DdkxKcXRrLVpqX0hTU2JMcmRwOVZzWjlQZ0NVTWRTX0I?oc=5"
+}
+],
+"m30": 1,
+"m120": 3,
+"msrc": 3,
+"trending": false,
+"score": 90,
+"id": "liv"
 },
 {
 "name": "Pom Friterie",
@@ -206,98 +310,6 @@
 "trending": false,
 "score": 85,
 "id": "coco-och-carmen"
-},
-{
-"name": "Ett Hem",
-"cat": "lyx",
-"price": 4,
-"price_src": "Avsmakningsmeny – fine dining",
-"addr": "Sköldungagatan 2",
-"area": "",
-"blurb": "",
-"sources": [
-{
-"kind": "lista",
-"source": "Time Out",
-"label": "25 bästa restaurangerna 2026 – plats 2",
-"rank": 2,
-"url": "https://www.timeout.com/sv/stockholm/restauranger/stockholms-basta-restauranger"
-}
-],
-"status": null,
-"note": "",
-"price_est": false,
-"aliases": [],
-"lat": 59.3455417,
-"lon": 18.0677104,
-"loc": "adress",
-"web": "",
-"news": [
-{
-"title": "Svenska Ett Hem bland världens 25 mest inflytelserika hotell",
-"source": "Fooddayme",
-"date": "2026-12-03",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb1ZaSGxiSlB2eTZpSmlmY1lLbnNWeWh1QmJjMWJfUWQ1dENwYVRyVndsaUl3Y2tPSWJvTFVZbi1kMmY3Y3QyNTlVNWN3WUJNZW9tM0xpTzhBcUlLNXhzbkxKN0dGSE1PcU9mNENkRFl1bkRySmZPcERkcThWaGl3M0JzMjFIQS1wZERBaTVTNnFUNWdRVFUwbW1YZGlDQQ?oc=5"
-},
-{
-"title": "Görvälns Slott får 19,9 av 20 – delar toppen med Ett Hem",
-"source": "Fooddayme",
-"date": "2026-10-02",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQek01X1B2aDBTcU4tdTQ1aGJ3VXJLQzkyVDBKWXoyUlEwUWN5RTNrVUxSTExheDJuQjZaVXFEWnllMDJhLUcwZjA4c0VycDJIZ3VVM1BMR1A0ZlIzNzN2cDZKTWFDc19oeVNUTTdxeDk0dXVFVEI3QW15S1FwOG5CSGl3eDBoRGtYWHdNY1pSbFRxY2dPTUY2ZXhCVWhYQXIwZGE4?oc=5"
-}
-],
-"m30": 1,
-"m120": 2,
-"msrc": 1,
-"trending": false,
-"score": 83,
-"id": "ett-hem"
-},
-{
-"name": "Liv",
-"cat": "middag",
-"price": 3,
-"price_src": "Time Out: Fyrarätters för cirka 700 kronor.",
-"addr": "Södermalmstorg 1",
-"area": "",
-"blurb": "Stjärnkockarna Tommy Myllymäki och Pi Le står bakom flera restauranger, som Bobergs Matsal och Michelinkrogen Aira.",
-"sources": [
-{
-"kind": "lista",
-"source": "Time Out",
-"label": "25 bästa restaurangerna 2026 – plats 12",
-"rank": 12,
-"url": "https://www.timeout.com/sv/stockholm/restauranger/stockholms-basta-restauranger"
-}
-],
-"status": "want",
-"note": "",
-"price_est": false,
-"aliases": [],
-"lat": 59.3201649,
-"lon": 18.0703448,
-"loc": "adress",
-"web": "",
-"news": [
-{
-"title": "Tommy Myllymäkis restaurang Liv bjuder in till jullunch",
-"source": "Cafe.se",
-"date": "2026-10-30",
-"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOX3RzSzFjZ3dvUWhFeHV3TWl5QzZJX0dxcUdJbFdhR3RLV1pyM3UwUlItRDgxMGdYelFOZnhuendReUFWYVBxTk91ZVVMNWZfVEc3bzJfNHNUT1dUMzB5b3FjQmhlMnZGTDJTV00zRU5icDlxVEREV0hqWUZHZE85R0pR?oc=5"
-},
-{
-"title": "Liv: Stjärnkockarnas slink in-ställe blir ett lotteri",
-"source": "Dagens Nyheter",
-"date": "2026-09-25",
-"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcFZWeEtEd3k0WVE3WGdiTTNudE9Pd2E4WU82QlZ4a21tSmtzaEtEc1RQdFRmdmYzRGVWZzJQZGUxNEJDeC1xRU8zd2k4Rmd3clctS2QtWlBVMlE1RlpkYkk0VE5DdkxKcXRrLVpqX0hTU2JMcmRwOVZzWjlQZ0NVTWRTX0I?oc=5"
-}
-],
-"m30": 0,
-"m120": 2,
-"msrc": 2,
-"trending": false,
-"score": 81,
-"id": "liv"
 },
 {
 "name": "Gondolen",
@@ -2346,44 +2358,6 @@
 "id": "emberlin"
 },
 {
-"name": "MXCO",
-"cat": "middag",
-"price": 3,
-"price_src": "Uppskattat",
-"addr": "Klarabergsviadukten 70",
-"area": "City",
-"blurb": "Prisad i Mexiko och utsedd till en av världens främsta mexikanska restauranger (nov 2026).",
-"sources": [],
-"status": null,
-"note": "",
-"price_est": true,
-"aliases": [],
-"lat": 59.3311805,
-"lon": 18.0571328,
-"loc": "adress",
-"web": "",
-"news": [
-{
-"title": "Efter bara två år – nu prisas MXCO i Mexiko",
-"source": "RS & FastFood",
-"date": "2026-12-01",
-"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcFlzcHZNc1U5SGNXWVRZYVBZRWdMX1QzQlNTTm5zby1QaXhVZXJXTlc2ekFfTC1KSDRaXzB3b2lmZW9SY2IzS2hHbE5uMkJNUzRtNXNkMXpWRlFiSXg1b0Etd1JRS1JvUVNBYjZfSDV1YmhHYzNHRmFKVFVNWUFOclJGMVRQTWtqYnhWamVB?oc=5"
-},
-{
-"title": "MXCO Menú de Oro 2026 – meny, pris och bokning",
-"source": "HurBra.se",
-"date": "2026-11-24",
-"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hMG5SQzFpRGtEQVhTc0tGYkFQRlVaQWV1cE0tNm15Znk0Tk83ZmI1Vl9fNDZNcTNPZ01iNWw2UjMzSjNYTDlfckxPTEJET3VDa1E?oc=5"
-}
-],
-"m30": 2,
-"m120": 2,
-"msrc": 2,
-"trending": true,
-"score": 58,
-"id": "mxco"
-},
-{
 "name": "Hantverket",
 "cat": "middag",
 "price": 3,
@@ -2979,6 +2953,38 @@
 "trending": false,
 "score": 41,
 "id": "maison-d-alsace"
+},
+{
+"name": "MXCO",
+"cat": "middag",
+"price": 3,
+"price_src": "Uppskattat",
+"addr": "Klarabergsviadukten 70",
+"area": "City",
+"blurb": "Prisad i Mexiko och utsedd till en av världens främsta mexikanska restauranger (nov 2026).",
+"sources": [],
+"status": null,
+"note": "",
+"price_est": true,
+"aliases": [],
+"lat": 59.3311805,
+"lon": 18.0571328,
+"loc": "adress",
+"web": "",
+"news": [
+{
+"title": "MXCO Menú de Oro 2026 – meny, pris och bokning",
+"source": "HurBra.se",
+"date": "2026-11-24",
+"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hMG5SQzFpRGtEQVhTc0tGYkFQRlVaQWV1cE0tNm15Znk0Tk83ZmI1Vl9fNDZNcTNPZ01iNWw2UjMzSjNYTDlfckxPTEJET3VDa1E?oc=5"
+}
+],
+"m30": 1,
+"m120": 1,
+"msrc": 1,
+"trending": false,
+"score": 41,
+"id": "mxco"
 },
 {
 "name": "Kafé Söder",
