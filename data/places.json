@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08",
+"updated": "2026-12-09",
 "cats": {
 "street": "Streetfood",
 "cafe": "Café & bageri",
@@ -42,6 +42,12 @@
 "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNallIa0ZyUzFveEExWUlwRFY3eE8ydi14UW52ZDVJeXI1UWNuaG9XYTBuNjExZjd4NDFnNGlyeW5qeG5oSnBsNEFxVTMwdEtxd0pfYkEzZ2FSaWl0MHg4WS1FeUJ2T2Fnd1V5UnhkYnptX0ZqMzJ6S3R4MFQ2cEpSYm1MVEpDcjl5VEx3RHdLd3ZzTnc3UFE?oc=5"
 },
 {
+"title": "Efter sex år lämnar kockduon Aira – nu väntar ett nytt kapitel",
+"source": "Börskollen",
+"date": "2026-11-20",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSnRtQVlWamZvdDM0VkNLRGsyQUIzQjRoVnNCdlFRZ2x0R1g0THdTZzlxN2VONUk0WjVNWF9mSWxfSXRzRmI5cXZkOXN3VEU4MTh0R1BjRER6QzdmcEpqYjVyOFI2em95LW1panNybHNmSUQ5Sk1YTXJweHN0cHNiTDJLZS1CZFNy?oc=5"
+},
+{
 "title": "Kockduon lämnar stjärnkrogen Aira",
 "source": "DI",
 "date": "2026-11-19",
@@ -60,9 +66,9 @@
 "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcTd2TVMyWm1VdE5fOHg3VmtlaFIxSkNRb01pZnhxcG9HQ2tfVFhMckZUOVM3UFh2bThDY2lKUEZGcTNCMV9FZ3EtY1dCckxWTWFxdTZ1Qk1ZUEZjN3FpdU15d09qVWNmcXdmVVJNc1JhU1JsWnViNUxaQTJqTHNwel9IUUFLV0owREh2MzJJS2F5MWlXQ2czSEw5LVhtZw?oc=5"
 }
 ],
-"m30": 4,
-"m120": 4,
-"msrc": 4,
+"m30": 5,
+"m120": 5,
+"msrc": 5,
 "trending": true,
 "score": 100,
 "id": "aira"
@@ -116,8 +122,60 @@
 "m120": 3,
 "msrc": 2,
 "trending": true,
-"score": 93,
+"score": 86,
 "id": "ett-hem"
+},
+{
+"name": "La Neta",
+"cat": "street",
+"price": 1,
+"price_src": "",
+"addr": "Barnhusgatan 2",
+"area": "City & Södermalm",
+"blurb": "Stockholms bästa taquería sedan 2009. Ett par trånga lokaler där du beställer över disk, får en plastbricka med tacos på små majstortillor och letar efter ett bord som (åtminstone kring lunch) redan är upptaget. Marinerat fläsk, h",
+"sources": [
+{
+"kind": "lista",
+"source": "Time Out",
+"label": "15 bästa streetfood 2026 – plats 2",
+"rank": 2,
+"url": "https://www.timeout.com/sv/stockholm/restauranger/stockholms-basta-streetfood"
+}
+],
+"status": null,
+"note": "",
+"price_est": true,
+"aliases": [],
+"lat": 59.336626,
+"lon": 18.058159,
+"loc": "osm",
+"web": "https://www.laneta.se/",
+"news": [
+{
+"title": "La Neta etablerar sig i Miss Q på Fridhemsplan | Alecta Fastigheter AB",
+"source": "Via TT",
+"date": "2026-12-08",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZzRZM2IwalBYNkl2SjVOSmkzNnpCOXo1RzFMdDNqU3JDaUZUcmlDZ2U5NTRqY2JjaHQ4bklwSy1ySlQyWTZIWXF1TFY3cTA5OXhoU2JXdUFMU2ExdDZCWmF3ZXUyMmdvZVpnTVpRNW4xeFNJckd1MnBuLW1TbU00VW82R25VN09ILTJSczFVRnIxcjFibEdVU2pXbTUyMDZ1NEFqRzJzN3JMSWhXWURFY05UZEtSY2M?oc=5"
+},
+{
+"title": "La Neta med bageri till Miss Q på Kungsholmen",
+"source": "Fastighetsnytt",
+"date": "2026-12-08",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdTFzd3ZEa2NaeW5yUVNFaGRrY1BmaGhuT1VRU1BmOUtiY1dGZ0IxYlBjY3MtU25CTlFQV2pRTnVJdmt2V3FkSjk1S0gzVkNFSHRIOXdjYW5FVjVaYmhWMDh4RmNVQkVHeU5JQ203enFLYVdtdnFZQUxxZGQtbW1PWWdmZGdTZlg5S1hfM0lVWlJMSVZfRmYwN2w4amU5bGRFaXVB?oc=5"
+},
+{
+"title": "La Neta med bageri till Kungsholmen",
+"source": "Fastighetsnytt",
+"date": "2026-12-08",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbENNUDQ2Mkx0TGlqT0hKS0c2YnNpTVp2Z3RKQVZRVjc4Y21LeVFpLWVXUmtmYzVCZTFZREJkTTAzOVBmZVlPM1czTVpVYnhWSDc2bnh0em9JUDBsQzU4SUp6VWU5ZTJBaVdScUxwSEE3ejZJRTVSdXNuYlhoTENPOEZJWjRaSTRkWVh1dlN5eXJXSmlJV3c?oc=5"
+}
+],
+"m30": 3,
+"m120": 3,
+"msrc": 2,
+"trending": true,
+"score": 86,
+"id": "la-neta"
 },
 {
 "name": "Liv",
@@ -168,7 +226,7 @@
 "m120": 3,
 "msrc": 3,
 "trending": false,
-"score": 90,
+"score": 84,
 "id": "liv"
 },
 {
@@ -208,7 +266,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 89,
+"score": 83,
 "id": "pom-friterie"
 },
 {
@@ -260,56 +318,54 @@
 "m120": 3,
 "msrc": 3,
 "trending": false,
-"score": 87,
+"score": 80,
 "id": "lennart-och-bror-fisk"
 },
 {
-"name": "Coco & Carmen",
-"cat": "middag",
-"price": 3,
-"price_src": "Time Out: Expect to pay around SEK 650–850 for the lunch tasting menu.",
-"addr": "Banérgatan 7",
-"area": "",
-"blurb": "A whimsical neighbourhood bistro with eclectic décor, where you'll be treated to a playful multi-course tasting menu.",
+"name": "Ekstedt",
+"cat": "lyx",
+"price": 4,
+"price_src": "Time Out: Räkna med att betala cirka 5 200 kronor för en avsmakningsmeny med tillhörande dryckespaket.",
+"addr": "Humlegårdsgatan 17",
+"area": "City",
+"blurb": "Matlagning över öppen eld, signerad den erkända kocken Niklas Ekstedt. Hans finkrog ligger ett stenkast från Stureplan men väl därinne förflyttas man till en gastronomisk gillestuga i Jämtland. Avsmakningsmenyn sker i flera etappe",
 "sources": [
 {
 "kind": "lista",
 "source": "Time Out",
-"label": "Bästa lunchställena – plats 8",
-"rank": 8,
-"url": "https://www.timeout.com/stockholm/restaurants/stockholms-best-lunch-restaurants"
+"label": "Michelinkrogarna",
+"rank": null,
+"url": "https://www.timeout.com/sv/stockholm/restauranger/michelinrestauranger-stockholm"
 }
 ],
-"status": "tested",
+"status": null,
 "note": "",
 "price_est": false,
-"aliases": [
-"Coco Carmen"
-],
-"lat": 59.3329363,
-"lon": 18.0913559,
-"loc": "adress",
-"web": "",
+"aliases": [],
+"lat": 59.336736,
+"lon": 18.074844,
+"loc": "osm",
+"web": "https://ekstedt.nu/",
 "news": [
 {
-"title": "”Det är hemskt” Joakim driver listeriadrabbade Coco & Carmen",
+"title": "Lars Jesper Ekstedt - Fly Me To The Moon av Frank Sinatra (hela audition 2020)",
 "source": "TV4 Nyheterna",
-"date": "2026-10-29",
-"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ0xIYWN2alR4OWNmTUZnMnc5X2dKY3FUM2NQY05qcms2RG9rWkQ4VlVLbDhnN29uZTFpSHd0ZzBTTDIwZWh5b0x5czR0MlQ3WHIxTkQteXJ5OWRSZTBoYmd0SGF6YXg4YjdEMlVydm90OW9IeHVZbVRpbmdhOWNtbnFmWHZXRnQ5eG5UMkxpSVNKRzF4UnNqblo4N0lpdG9vUnFERDlxbWc?oc=5"
+"date": "2026-12-08",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjJJNk9QMm5nMy1kaEpzOThJMHRnWjFGUjQtaDNPVjNLUFdmNGE1VTBWQU1yRnlHRnIwZ3VXQVNmZllEMlJvWXZicGwyNTdaZTFzc2VUUFdKSkEzTEZWYzM4UnVUcmNuZE02Nkowbnh0aThsZldKT2stNmV3NThnT1oyMm52ajVXRmF0NFl5RzU3aEVyXzBlWXlHUFZEb1NqVllVbDduQ0lvNTVPdERJMVR1cHFfMGNXRDZJVmQ4RkE?oc=5"
 },
 {
-"title": "Coco & Carmen imponerar efter krisen",
-"source": "DI",
-"date": "2026-09-10",
-"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TZXRZdGNjR0NzQzVBbWQxRzFSY2stYUdXbjN2UmR3VEJjOGJHSHJmYUpnZjY3eW1wN0pFWlVTRy1fV0MzM2hUWkVPY19fb1h5V3pYZDVxeElod1NGeTZRcm9GdGxIWGFRb0xCU2lqLXB0SS1UcS1n?oc=5"
+"title": "Ny jury i Sveriges mästerkock – Sjöstedt, Ekstedt och Nordström",
+"source": "Metro Mode",
+"date": "2026-09-21",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNWthTTNuU2t6M0tQSF9INGxxMnJDN1VNM1AyeUxDOThjS29pcWlMOEM3NmZ6YVMwREx0WlJHcDR6eVVaRUNKSEU4QUdPa1Z2Q2xHNGY3Vzc1TFUybWRNYzMyQ1BKYWU5eDE2dWRLTFJZcVl4Q25jNHQ0TTlsWVZZVXV6Y2wzLWZ4NVdnTWRvclhsWnZLaktCbEUzWQ?oc=5"
 }
 ],
-"m30": 0,
+"m30": 1,
 "m120": 2,
 "msrc": 2,
 "trending": false,
-"score": 85,
-"id": "coco-och-carmen"
+"score": 76,
+"id": "ekstedt"
 },
 {
 "name": "Gondolen",
@@ -348,100 +404,50 @@
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 75,
+"score": 70,
 "id": "gondolen"
 },
 {
-"name": "Ekstedt",
-"cat": "lyx",
-"price": 4,
-"price_src": "Time Out: Räkna med att betala cirka 5 200 kronor för en avsmakningsmeny med tillhörande dryckespaket.",
-"addr": "Humlegårdsgatan 17",
-"area": "City",
-"blurb": "Matlagning över öppen eld, signerad den erkända kocken Niklas Ekstedt. Hans finkrog ligger ett stenkast från Stureplan men väl därinne förflyttas man till en gastronomisk gillestuga i Jämtland. Avsmakningsmenyn sker i flera etappe",
-"sources": [
-{
-"kind": "lista",
-"source": "Time Out",
-"label": "Michelinkrogarna",
-"rank": null,
-"url": "https://www.timeout.com/sv/stockholm/restauranger/michelinrestauranger-stockholm"
-}
-],
-"status": null,
-"note": "",
-"price_est": false,
-"aliases": [],
-"lat": 59.336736,
-"lon": 18.074844,
-"loc": "osm",
-"web": "https://ekstedt.nu/",
-"news": [
-{
-"title": "Ekstedt, Ulriksdal och Operakällaren – tre hyllade julbord i Stockholm",
-"source": "Metro Mode",
-"date": "2026-11-27",
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaFhpS3Q4Q3owUUJJNW5VdHVFQkg4dlF4RjcwZlFoVnVhdW9xZ2N5d2x0QW1hUzNPT2lDMmU2bTU1T3RDYUdvc1ZqbXNwcWFCamVaVkdFbzB5VzFCOGJmeWFsUU9sbmF4SUJWYTN3V2lBUnFNN3hQcTJidThnYXZlbVpMX0txYU9rZFZ4UC1ybWtzTmxZRmdEN093a1pfVkVHQVRHLUlrbTMzNVgzWnA4?oc=5"
-},
-{
-"title": "Ny jury i Sveriges mästerkock – Sjöstedt, Ekstedt och Nordström",
-"source": "Metro Mode",
-"date": "2026-09-21",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNWthTTNuU2t6M0tQSF9INGxxMnJDN1VNM1AyeUxDOThjS29pcWlMOEM3NmZ6YVMwREx0WlJHcDR6eVVaRUNKSEU4QUdPa1Z2Q2xHNGY3Vzc1TFUybWRNYzMyQ1BKYWU5eDE2dWRLTFJZcVl4Q25jNHQ0TTlsWVZZVXV6Y2wzLWZ4NVdnTWRvclhsWnZLaktCbEUzWQ?oc=5"
-}
-],
-"m30": 1,
-"m120": 2,
-"msrc": 1,
-"trending": false,
-"score": 74,
-"id": "ekstedt"
-},
-{
-"name": "Operakällaren",
-"cat": "lyx",
-"price": 4,
-"price_src": "Time Out: Avsmakningsmenyn ”Chef’s Choice” kostar 3 300 kr per person, med vinpaket tillgängligt mot en extra kostnad.",
-"addr": "Karl XII:s torg 3",
+"name": "Coco & Carmen",
+"cat": "middag",
+"price": 3,
+"price_src": "Time Out: Expect to pay around SEK 650–850 for the lunch tasting menu.",
+"addr": "Banérgatan 7",
 "area": "",
-"blurb": "En av Stockholms vackraste matsalar med anor från 1787. Förr i tiden var det ett känt stammishak för operans sångare som lär ha sprungit ner hit och tagit sig en “stenborgare” (snaps med en skorpa på sidan) i pausen. På 1950-talet",
+"blurb": "A whimsical neighbourhood bistro with eclectic décor, where you'll be treated to a playful multi-course tasting menu.",
 "sources": [
 {
 "kind": "lista",
 "source": "Time Out",
-"label": "Michelinkrogarna",
-"rank": null,
-"url": "https://www.timeout.com/sv/stockholm/restauranger/michelinrestauranger-stockholm"
+"label": "Bästa lunchställena – plats 8",
+"rank": 8,
+"url": "https://www.timeout.com/stockholm/restaurants/stockholms-best-lunch-restaurants"
 }
 ],
-"status": null,
+"status": "tested",
 "note": "",
 "price_est": false,
-"aliases": [],
-"lat": 59.329703,
-"lon": 18.071275,
-"loc": "osm",
-"web": "https://www.operakallaren.se/",
+"aliases": [
+"Coco Carmen"
+],
+"lat": 59.3329363,
+"lon": 18.0913559,
+"loc": "adress",
+"web": "",
 "news": [
 {
-"title": "Ekstedt, Ulriksdal och Operakällaren – tre hyllade julbord i Stockholm",
-"source": "Metro Mode",
-"date": "2026-11-27",
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaFhpS3Q4Q3owUUJJNW5VdHVFQkg4dlF4RjcwZlFoVnVhdW9xZ2N5d2x0QW1hUzNPT2lDMmU2bTU1T3RDYUdvc1ZqbXNwcWFCamVaVkdFbzB5VzFCOGJmeWFsUU9sbmF4SUJWYTN3V2lBUnFNN3hQcTJidThnYXZlbVpMX0txYU9rZFZ4UC1ybWtzTmxZRmdEN093a1pfVkVHQVRHLUlrbTMzNVgzWnA4?oc=5"
-},
-{
-"title": "Operakällaren stänger i fem år – sista chansen före nyår",
-"source": "Metro Mode",
-"date": "2026-09-23",
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ2Z2eFk2aEZ3UlhPcU9scWp3Z0RncWFTMjFzUjlKWE9jeWgzOUYtX1IwY2FjYmd1NU9GRURpZXRzbEdYNTdCTkpMai1PdWRDNVMyXzlGYmtFeDRTMXVUYVJuRDFSLXNWblJsZGoza1hGaVdDN000SzdyTjlaWGNRLUhTYjVWUE1kN25KQjRvSnRPb0NL?oc=5"
+"title": "Coco & Carmen imponerar efter krisen",
+"source": "DI",
+"date": "2026-09-10",
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TZXRZdGNjR0NzQzVBbWQxRzFSY2stYUdXbjN2UmR3VEJjOGJHSHJmYUpnZjY3eW1wN0pFWlVTRy1fV0MzM2hUWkVPY19fb1h5V3pYZDVxeElod1NGeTZRcm9GdGxIWGFRb0xCU2lqLXB0SS1UcS1n?oc=5"
 }
 ],
-"m30": 1,
-"m120": 2,
+"m30": 0,
+"m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 74,
-"id": "operakallaren"
+"score": 69,
+"id": "coco-och-carmen"
 },
 {
 "name": "Bar Agrikultur",
@@ -473,7 +479,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 71,
+"score": 65,
 "id": "bar-agrikultur"
 },
 {
@@ -508,7 +514,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 71,
+"score": 65,
 "id": "amida-kolgrill"
 },
 {
@@ -541,7 +547,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 71,
+"score": 65,
 "id": "ruth"
 },
 {
@@ -574,7 +580,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 71,
+"score": 65,
 "id": "misshumasshu"
 },
 {
@@ -607,41 +613,48 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 71,
+"score": 65,
 "id": "800-grader-slice-shop"
 },
 {
-"name": "La Neta",
-"cat": "street",
-"price": 1,
-"price_src": "",
-"addr": "Barnhusgatan 2",
-"area": "City & Södermalm",
-"blurb": "Stockholms bästa taquería sedan 2009. Ett par trånga lokaler där du beställer över disk, får en plastbricka med tacos på små majstortillor och letar efter ett bord som (åtminstone kring lunch) redan är upptaget. Marinerat fläsk, h",
+"name": "Operakällaren",
+"cat": "lyx",
+"price": 4,
+"price_src": "Time Out: Avsmakningsmenyn ”Chef’s Choice” kostar 3 300 kr per person, med vinpaket tillgängligt mot en extra kostnad.",
+"addr": "Karl XII:s torg 3",
+"area": "",
+"blurb": "En av Stockholms vackraste matsalar med anor från 1787. Förr i tiden var det ett känt stammishak för operans sångare som lär ha sprungit ner hit och tagit sig en “stenborgare” (snaps med en skorpa på sidan) i pausen. På 1950-talet",
 "sources": [
 {
 "kind": "lista",
 "source": "Time Out",
-"label": "15 bästa streetfood 2026 – plats 2",
-"rank": 2,
-"url": "https://www.timeout.com/sv/stockholm/restauranger/stockholms-basta-streetfood"
+"label": "Michelinkrogarna",
+"rank": null,
+"url": "https://www.timeout.com/sv/stockholm/restauranger/michelinrestauranger-stockholm"
 }
 ],
 "status": null,
 "note": "",
-"price_est": true,
+"price_est": false,
 "aliases": [],
-"lat": 59.336626,
-"lon": 18.058159,
+"lat": 59.329703,
+"lon": 18.071275,
 "loc": "osm",
-"web": "https://www.laneta.se/",
-"news": [],
+"web": "https://www.operakallaren.se/",
+"news": [
+{
+"title": "Operakällaren stänger i fem år – sista chansen före nyår",
+"source": "Metro Mode",
+"date": "2026-09-23",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ2Z2eFk2aEZ3UlhPcU9scWp3Z0RncWFTMjFzUjlKWE9jeWgzOUYtX1IwY2FjYmd1NU9GRURpZXRzbEdYNTdCTkpMai1PdWRDNVMyXzlGYmtFeDRTMXVUYVJuRDFSLXNWblJsZGoza1hGaVdDN000SzdyTjlaWGNRLUhTYjVWUE1kN25KQjRvSnRPb0NL?oc=5"
+}
+],
 "m30": 0,
-"m120": 0,
-"msrc": 0,
+"m120": 1,
+"msrc": 1,
 "trending": false,
-"score": 70,
-"id": "la-neta"
+"score": 65,
+"id": "operakallaren"
 },
 {
 "name": "Bageri Slipen",
@@ -673,7 +686,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 70,
+"score": 64,
 "id": "bageri-slipen"
 },
 {
@@ -706,7 +719,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 70,
+"score": 64,
 "id": "falafelbaren"
 },
 {
@@ -739,7 +752,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 70,
+"score": 64,
 "id": "kalf-och-hansen"
 },
 {
@@ -772,7 +785,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 68,
+"score": 63,
 "id": "miyakodori"
 },
 {
@@ -812,7 +825,7 @@
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 68,
+"score": 63,
 "id": "nektar"
 },
 {
@@ -845,7 +858,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 68,
+"score": 63,
 "id": "ta-ameya"
 },
 {
@@ -878,7 +891,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 68,
+"score": 63,
 "id": "svedjan-bageri"
 },
 {
@@ -911,7 +924,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 68,
+"score": 63,
 "id": "soppteatern"
 },
 {
@@ -944,7 +957,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 68,
+"score": 63,
 "id": "hasselson"
 },
 {
@@ -977,7 +990,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 67,
+"score": 62,
 "id": "surfers"
 },
 {
@@ -1010,7 +1023,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 67,
+"score": 62,
 "id": "brunos-korvbar"
 },
 {
@@ -1043,7 +1056,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 67,
+"score": 62,
 "id": "bullar-och-brod"
 },
 {
@@ -1076,7 +1089,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 67,
+"score": 62,
 "id": "haga-bottega"
 },
 {
@@ -1109,7 +1122,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 67,
+"score": 62,
 "id": "amo"
 },
 {
@@ -1142,7 +1155,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 66,
+"score": 61,
 "id": "babette"
 },
 {
@@ -1175,7 +1188,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 66,
+"score": 61,
 "id": "bird"
 },
 {
@@ -1210,7 +1223,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 66,
+"score": 61,
 "id": "mellqvist-kaffebar"
 },
 {
@@ -1243,7 +1256,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 66,
+"score": 61,
 "id": "sundevich"
 },
 {
@@ -1276,7 +1289,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 65,
+"score": 60,
 "id": "petri"
 },
 {
@@ -1316,7 +1329,7 @@
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 65,
+"score": 60,
 "id": "farang"
 },
 {
@@ -1356,7 +1369,7 @@
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 65,
+"score": 60,
 "id": "landbyska-verket"
 },
 {
@@ -1389,7 +1402,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 65,
+"score": 60,
 "id": "mormors-dumplings"
 },
 {
@@ -1422,7 +1435,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 65,
+"score": 60,
 "id": "drop-coffee"
 },
 {
@@ -1455,7 +1468,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 65,
+"score": 60,
 "id": "cucina-povera"
 },
 {
@@ -1488,7 +1501,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 65,
+"score": 60,
 "id": "viet-kitchen"
 },
 {
@@ -1521,7 +1534,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 63,
+"score": 59,
 "id": "bord"
 },
 {
@@ -1554,7 +1567,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 63,
+"score": 59,
 "id": "cong"
 },
 {
@@ -1587,7 +1600,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 63,
+"score": 59,
 "id": "eken"
 },
 {
@@ -1620,7 +1633,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 63,
+"score": 59,
 "id": "xulo"
 },
 {
@@ -1653,7 +1666,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 62,
+"score": 57,
 "id": "leijontornet"
 },
 {
@@ -1686,7 +1699,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 62,
+"score": 57,
 "id": "sandhaxan"
 },
 {
@@ -1719,7 +1732,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 62,
+"score": 57,
 "id": "sempre"
 },
 {
@@ -1752,7 +1765,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 62,
+"score": 57,
 "id": "omnipollos-hatt"
 },
 {
@@ -1785,7 +1798,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 61,
+"score": 56,
 "id": "ag"
 },
 {
@@ -1818,7 +1831,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 61,
+"score": 56,
 "id": "a-b-cafe"
 },
 {
@@ -1851,7 +1864,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 61,
+"score": 56,
 "id": "restaurang-dagmar"
 },
 {
@@ -1884,7 +1897,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 59,
+"score": 55,
 "id": "tosto"
 },
 {
@@ -1917,7 +1930,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 59,
+"score": 55,
 "id": "savoj"
 },
 {
@@ -1950,7 +1963,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 59,
+"score": 55,
 "id": "pataka"
 },
 {
@@ -1983,7 +1996,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 58,
+"score": 53,
 "id": "bistro-zissou"
 },
 {
@@ -2016,7 +2029,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 58,
+"score": 53,
 "id": "k25"
 },
 {
@@ -2049,7 +2062,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 58,
+"score": 53,
 "id": "mahalo"
 },
 {
@@ -2082,7 +2095,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 58,
+"score": 53,
 "id": "dashi"
 },
 {
@@ -2118,7 +2131,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 58,
+"score": 53,
 "id": "adam-albin"
 },
 {
@@ -2151,7 +2164,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 58,
+"score": 53,
 "id": "sushi-sho"
 },
 {
@@ -2184,7 +2197,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 58,
+"score": 53,
 "id": "ergo"
 },
 {
@@ -2217,7 +2230,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 58,
+"score": 53,
 "id": "nour"
 },
 {
@@ -2250,7 +2263,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 58,
+"score": 53,
 "id": "seafood-gastro"
 },
 {
@@ -2283,7 +2296,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 58,
+"score": 53,
 "id": "etoile"
 },
 {
@@ -2316,7 +2329,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 58,
+"score": 53,
 "id": "celeste"
 },
 {
@@ -2354,7 +2367,7 @@
 "m120": 2,
 "msrc": 2,
 "trending": false,
-"score": 58,
+"score": 53,
 "id": "emberlin"
 },
 {
@@ -2392,7 +2405,7 @@
 "m120": 2,
 "msrc": 2,
 "trending": false,
-"score": 58,
+"score": 53,
 "id": "hantverket"
 },
 {
@@ -2425,7 +2438,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 56,
+"score": 52,
 "id": "m-o-a-s"
 },
 {
@@ -2458,7 +2471,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 56,
+"score": 52,
 "id": "creme-nybrogatan"
 },
 {
@@ -2491,7 +2504,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 55,
+"score": 51,
 "id": "mamawolf"
 },
 {
@@ -2524,7 +2537,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 55,
+"score": 51,
 "id": "k-markt-garnisonen"
 },
 {
@@ -2557,7 +2570,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 53,
+"score": 49,
 "id": "lilla-ego"
 },
 {
@@ -2590,7 +2603,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 53,
+"score": 49,
 "id": "fomo"
 },
 {
@@ -2623,7 +2636,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 52,
+"score": 48,
 "id": "mancini"
 },
 {
@@ -2656,7 +2669,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 52,
+"score": 48,
 "id": "indian-street-food-och-co"
 },
 {
@@ -2689,7 +2702,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 50,
+"score": 46,
 "id": "teatergrillen"
 },
 {
@@ -2722,7 +2735,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 50,
+"score": 46,
 "id": "thongwiset"
 },
 {
@@ -2755,7 +2768,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 50,
+"score": 46,
 "id": "gaia-matbar"
 },
 {
@@ -2788,7 +2801,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 50,
+"score": 46,
 "id": "bar-ottocento"
 },
 {
@@ -2821,7 +2834,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 50,
+"score": 46,
 "id": "animo"
 },
 {
@@ -2854,7 +2867,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 50,
+"score": 46,
 "id": "pa-och-co"
 },
 {
@@ -2887,7 +2900,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 50,
+"score": 46,
 "id": "bistrot-paname"
 },
 {
@@ -2919,7 +2932,7 @@
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 41,
+"score": 38,
 "id": "non-grata"
 },
 {
@@ -2943,15 +2956,15 @@
 {
 "title": "Maison d'Alsace: Genuin fransk bistro som förvaltar det kulinariska arvet",
 "source": "Dagens Nyheter",
-"date": "2026-11-09",
+"date": "2026-11-06",
 "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQlFfbkdLeldVc01uYmRKNTlJNm1ZdW1sMW05VEF1R2pYaEVFcnQ2Y21PREVncy1KRnc3bTNiQTlFRUtITTJVd1AzSnB0Vm1sMm5Td01yZEZKSE03SFlrbzZGX2hpVXhKaVZkSFlBNklDb1JzUmtnLS1aN21lNFZZMDR5Z01xTk85T2xZazlScHQ2NHBpclYtaVpudlJZV00?oc=5"
 }
 ],
-"m30": 1,
+"m30": 0,
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 41,
+"score": 38,
 "id": "maison-d-alsace"
 },
 {
@@ -2983,7 +2996,7 @@
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 41,
+"score": 38,
 "id": "mxco"
 },
 {
