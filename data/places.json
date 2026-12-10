@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09",
+"updated": "2026-12-10",
 "cats": {
 "street": "Streetfood",
 "cafe": "Café & bageri",
@@ -42,12 +42,6 @@
 "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNallIa0ZyUzFveEExWUlwRFY3eE8ydi14UW52ZDVJeXI1UWNuaG9XYTBuNjExZjd4NDFnNGlyeW5qeG5oSnBsNEFxVTMwdEtxd0pfYkEzZ2FSaWl0MHg4WS1FeUJ2T2Fnd1V5UnhkYnptX0ZqMzJ6S3R4MFQ2cEpSYm1MVEpDcjl5VEx3RHdLd3ZzTnc3UFE?oc=5"
 },
 {
-"title": "Efter sex år lämnar kockduon Aira – nu väntar ett nytt kapitel",
-"source": "Börskollen",
-"date": "2026-11-20",
-"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSnRtQVlWamZvdDM0VkNLRGsyQUIzQjRoVnNCdlFRZ2x0R1g0THdTZzlxN2VONUk0WjVNWF9mSWxfSXRzRmI5cXZkOXN3VEU4MTh0R1BjRER6QzdmcEpqYjVyOFI2em95LW1panNybHNmSUQ5Sk1YTXJweHN0cHNiTDJLZS1CZFNy?oc=5"
-},
-{
 "title": "Kockduon lämnar stjärnkrogen Aira",
 "source": "DI",
 "date": "2026-11-19",
@@ -66,64 +60,12 @@
 "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcTd2TVMyWm1VdE5fOHg3VmtlaFIxSkNRb01pZnhxcG9HQ2tfVFhMckZUOVM3UFh2bThDY2lKUEZGcTNCMV9FZ3EtY1dCckxWTWFxdTZ1Qk1ZUEZjN3FpdU15d09qVWNmcXdmVVJNc1JhU1JsWnViNUxaQTJqTHNwel9IUUFLV0owREh2MzJJS2F5MWlXQ2czSEw5LVhtZw?oc=5"
 }
 ],
-"m30": 5,
-"m120": 5,
-"msrc": 5,
+"m30": 4,
+"m120": 4,
+"msrc": 4,
 "trending": true,
 "score": 100,
 "id": "aira"
-},
-{
-"name": "Ett Hem",
-"cat": "lyx",
-"price": 4,
-"price_src": "Avsmakningsmeny – fine dining",
-"addr": "Sköldungagatan 2",
-"area": "",
-"blurb": "",
-"sources": [
-{
-"kind": "lista",
-"source": "Time Out",
-"label": "25 bästa restaurangerna 2026 – plats 2",
-"rank": 2,
-"url": "https://www.timeout.com/sv/stockholm/restauranger/stockholms-basta-restauranger"
-}
-],
-"status": null,
-"note": "",
-"price_est": false,
-"aliases": [],
-"lat": 59.3455417,
-"lon": 18.0677104,
-"loc": "adress",
-"web": "",
-"news": [
-{
-"title": "Ett Hem utsett till ett av världens 25 mest inflytelserika hotell",
-"source": "Cafe.se",
-"date": "2026-12-03",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMTBVRWtiZ3ZRV2NkaUl6Z1hleG5ld0RiZDExb2wwdG1zaEphVUtMUUlvNGt2enBSb29uaV81Rm1PTE0xbE80SWJmQlJrRzR1alotbGR6UmIxQ2R6Vk1uTGhlSFdNTGhueGFnVU96Tllyam8wdk80ZFBKRkV4bmp0QlNVS2FERVVaWG1OY1owMA?oc=5"
-},
-{
-"title": "Svenska Ett Hem bland världens 25 mest inflytelserika hotell",
-"source": "Fooddayme",
-"date": "2026-12-03",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb1ZaSGxiSlB2eTZpSmlmY1lLbnNWeWh1QmJjMWJfUWQ1dENwYVRyVndsaUl3Y2tPSWJvTFVZbi1kMmY3Y3QyNTlVNWN3WUJNZW9tM0xpTzhBcUlLNXhzbkxKN0dGSE1PcU9mNENkRFl1bkRySmZPcERkcThWaGl3M0JzMjFIQS1wZERBaTVTNnFUNWdRVFUwbW1YZGlDQQ?oc=5"
-},
-{
-"title": "Görvälns Slott får 19,9 av 20 – delar toppen med Ett Hem",
-"source": "Fooddayme",
-"date": "2026-10-02",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQek01X1B2aDBTcU4tdTQ1aGJ3VXJLQzkyVDBKWXoyUlEwUWN5RTNrVUxSTExheDJuQjZaVXFEWnllMDJhLUcwZjA4c0VycDJIZ3VVM1BMR1A0ZlIzNzN2cDZKTWFDc19oeVNUTTdxeDk0dXVFVEI3QW15S1FwOG5CSGl3eDBoRGtYWHdNY1pSbFRxY2dPTUY2ZXhCVWhYQXIwZGE4?oc=5"
-}
-],
-"m30": 2,
-"m120": 3,
-"msrc": 2,
-"trending": true,
-"score": 86,
-"id": "ett-hem"
 },
 {
 "name": "La Neta",
@@ -174,7 +116,7 @@
 "m120": 3,
 "msrc": 2,
 "trending": true,
-"score": 86,
+"score": 93,
 "id": "la-neta"
 },
 {
@@ -226,7 +168,7 @@
 "m120": 3,
 "msrc": 3,
 "trending": false,
-"score": 84,
+"score": 90,
 "id": "liv"
 },
 {
@@ -266,7 +208,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 83,
+"score": 89,
 "id": "pom-friterie"
 },
 {
@@ -318,7 +260,7 @@
 "m120": 3,
 "msrc": 3,
 "trending": false,
-"score": 80,
+"score": 87,
 "id": "lennart-och-bror-fisk"
 },
 {
@@ -354,18 +296,70 @@
 "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjJJNk9QMm5nMy1kaEpzOThJMHRnWjFGUjQtaDNPVjNLUFdmNGE1VTBWQU1yRnlHRnIwZ3VXQVNmZllEMlJvWXZicGwyNTdaZTFzc2VUUFdKSkEzTEZWYzM4UnVUcmNuZE02Nkowbnh0aThsZldKT2stNmV3NThnT1oyMm52ajVXRmF0NFl5RzU3aEVyXzBlWXlHUFZEb1NqVllVbDduQ0lvNTVPdERJMVR1cHFfMGNXRDZJVmQ4RkE?oc=5"
 },
 {
+"title": "Ekstedt, Ulriksdal och Operakällaren – tre hyllade julbord i Stockholm",
+"source": "Metro Mode",
+"date": "2026-11-27",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaFhpS3Q4Q3owUUJJNW5VdHVFQkg4dlF4RjcwZlFoVnVhdW9xZ2N5d2x0QW1hUzNPT2lDMmU2bTU1T3RDYUdvc1ZqbXNwcWFCamVaVkdFbzB5VzFCOGJmeWFsUU9sbmF4SUJWYTN3V2lBUnFNN3hQcTJidThnYXZlbVpMX0txYU9rZFZ4UC1ybWtzTmxZRmdEN093a1pfVkVHQVRHLUlrbTMzNVgzWnA4?oc=5"
+},
+{
 "title": "Ny jury i Sveriges mästerkock – Sjöstedt, Ekstedt och Nordström",
 "source": "Metro Mode",
 "date": "2026-09-21",
 "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNWthTTNuU2t6M0tQSF9INGxxMnJDN1VNM1AyeUxDOThjS29pcWlMOEM3NmZ6YVMwREx0WlJHcDR6eVVaRUNKSEU4QUdPa1Z2Q2xHNGY3Vzc1TFUybWRNYzMyQ1BKYWU5eDE2dWRLTFJZcVl4Q25jNHQ0TTlsWVZZVXV6Y2wzLWZ4NVdnTWRvclhsWnZLaktCbEUzWQ?oc=5"
 }
 ],
+"m30": 2,
+"m120": 3,
+"msrc": 2,
+"trending": true,
+"score": 84,
+"id": "ekstedt"
+},
+{
+"name": "Ett Hem",
+"cat": "lyx",
+"price": 4,
+"price_src": "Avsmakningsmeny – fine dining",
+"addr": "Sköldungagatan 2",
+"area": "",
+"blurb": "",
+"sources": [
+{
+"kind": "lista",
+"source": "Time Out",
+"label": "25 bästa restaurangerna 2026 – plats 2",
+"rank": 2,
+"url": "https://www.timeout.com/sv/stockholm/restauranger/stockholms-basta-restauranger"
+}
+],
+"status": null,
+"note": "",
+"price_est": false,
+"aliases": [],
+"lat": 59.3455417,
+"lon": 18.0677104,
+"loc": "adress",
+"web": "",
+"news": [
+{
+"title": "Svenska Ett Hem bland världens 25 mest inflytelserika hotell",
+"source": "Fooddayme",
+"date": "2026-12-03",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb1ZaSGxiSlB2eTZpSmlmY1lLbnNWeWh1QmJjMWJfUWQ1dENwYVRyVndsaUl3Y2tPSWJvTFVZbi1kMmY3Y3QyNTlVNWN3WUJNZW9tM0xpTzhBcUlLNXhzbkxKN0dGSE1PcU9mNENkRFl1bkRySmZPcERkcThWaGl3M0JzMjFIQS1wZERBaTVTNnFUNWdRVFUwbW1YZGlDQQ?oc=5"
+},
+{
+"title": "Görvälns Slott får 19,9 av 20 – delar toppen med Ett Hem",
+"source": "Fooddayme",
+"date": "2026-10-02",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQek01X1B2aDBTcU4tdTQ1aGJ3VXJLQzkyVDBKWXoyUlEwUWN5RTNrVUxSTExheDJuQjZaVXFEWnllMDJhLUcwZjA4c0VycDJIZ3VVM1BMR1A0ZlIzNzN2cDZKTWFDc19oeVNUTTdxeDk0dXVFVEI3QW15S1FwOG5CSGl3eDBoRGtYWHdNY1pSbFRxY2dPTUY2ZXhCVWhYQXIwZGE4?oc=5"
+}
+],
 "m30": 1,
 "m120": 2,
-"msrc": 2,
+"msrc": 1,
 "trending": false,
-"score": 76,
-"id": "ekstedt"
+"score": 83,
+"id": "ett-hem"
 },
 {
 "name": "Gondolen",
@@ -404,7 +398,7 @@
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 70,
+"score": 75,
 "id": "gondolen"
 },
 {
@@ -446,7 +440,7 @@
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 69,
+"score": 74,
 "id": "coco-och-carmen"
 },
 {
@@ -479,7 +473,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 65,
+"score": 71,
 "id": "bar-agrikultur"
 },
 {
@@ -514,7 +508,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 65,
+"score": 71,
 "id": "amida-kolgrill"
 },
 {
@@ -547,7 +541,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 65,
+"score": 71,
 "id": "ruth"
 },
 {
@@ -580,7 +574,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 65,
+"score": 71,
 "id": "misshumasshu"
 },
 {
@@ -613,7 +607,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 65,
+"score": 71,
 "id": "800-grader-slice-shop"
 },
 {
@@ -653,7 +647,7 @@
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 65,
+"score": 71,
 "id": "operakallaren"
 },
 {
@@ -686,7 +680,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 64,
+"score": 70,
 "id": "bageri-slipen"
 },
 {
@@ -719,7 +713,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 64,
+"score": 70,
 "id": "falafelbaren"
 },
 {
@@ -752,7 +746,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 64,
+"score": 70,
 "id": "kalf-och-hansen"
 },
 {
@@ -785,7 +779,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 63,
+"score": 68,
 "id": "miyakodori"
 },
 {
@@ -825,7 +819,7 @@
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 63,
+"score": 68,
 "id": "nektar"
 },
 {
@@ -858,7 +852,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 63,
+"score": 68,
 "id": "ta-ameya"
 },
 {
@@ -891,7 +885,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 63,
+"score": 68,
 "id": "svedjan-bageri"
 },
 {
@@ -924,7 +918,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 63,
+"score": 68,
 "id": "soppteatern"
 },
 {
@@ -957,7 +951,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 63,
+"score": 68,
 "id": "hasselson"
 },
 {
@@ -990,7 +984,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 62,
+"score": 67,
 "id": "surfers"
 },
 {
@@ -1023,7 +1017,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 62,
+"score": 67,
 "id": "brunos-korvbar"
 },
 {
@@ -1056,7 +1050,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 62,
+"score": 67,
 "id": "bullar-och-brod"
 },
 {
@@ -1089,7 +1083,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 62,
+"score": 67,
 "id": "haga-bottega"
 },
 {
@@ -1122,7 +1116,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 62,
+"score": 67,
 "id": "amo"
 },
 {
@@ -1155,7 +1149,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 61,
+"score": 66,
 "id": "babette"
 },
 {
@@ -1188,7 +1182,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 61,
+"score": 66,
 "id": "bird"
 },
 {
@@ -1223,7 +1217,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 61,
+"score": 66,
 "id": "mellqvist-kaffebar"
 },
 {
@@ -1256,7 +1250,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 61,
+"score": 66,
 "id": "sundevich"
 },
 {
@@ -1289,7 +1283,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 60,
+"score": 65,
 "id": "petri"
 },
 {
@@ -1329,48 +1323,8 @@
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 60,
+"score": 65,
 "id": "farang"
-},
-{
-"name": "Landbyska Verket",
-"cat": "middag",
-"price": 3,
-"price_src": "Uppskattat",
-"addr": "",
-"area": "",
-"blurb": "Nyöppnad kvarterskrog bara några steg från Svampen, där den inofficiella smakprofilen skulle kunna beskrivas som “allt vi själva gillar – lite moffigt och extra gott”. Vid rodret i köket står Anton Jansson, med ett förflutet på st",
-"sources": [
-{
-"kind": "lista",
-"source": "Time Out",
-"label": "25 bästa restaurangerna 2026 – plats 24",
-"rank": 24,
-"url": "https://www.timeout.com/sv/stockholm/restauranger/stockholms-basta-restauranger"
-}
-],
-"status": null,
-"note": "",
-"price_est": true,
-"aliases": [],
-"lat": 59.336777,
-"lon": 18.071774,
-"loc": "osm",
-"web": "",
-"news": [
-{
-"title": "Landbyska Verket Ljuvlig klassiker – kan vara det bästa vi ätit i år",
-"source": "Svenska Dagbladet",
-"date": "2026-08-11",
-"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNUllSlZvVjZ5ZTdQck9Uek1lY2JhbTlMTXNOT3VQTWtZd3JrbUQ5OEJRY2V2OVMyMGZ1T0docnZEaWFuX2ZKMFZBSlJ0OTd6cUZoNU1seXFHOEd4U0VSVGdlbVdRSDBxV0d5OFdhVEk5UHFBdlJ4RTFsOGtFdEEydmRSRDR5TXY4QjAxdHpJbkhlWTVVdm54Y082NGItbHRYajg5T0lkUklkSnhOQnc?oc=5"
-}
-],
-"m30": 0,
-"m120": 1,
-"msrc": 1,
-"trending": false,
-"score": 60,
-"id": "landbyska-verket"
 },
 {
 "name": "Mormors Dumplings",
@@ -1402,7 +1356,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 60,
+"score": 65,
 "id": "mormors-dumplings"
 },
 {
@@ -1435,7 +1389,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 60,
+"score": 65,
 "id": "drop-coffee"
 },
 {
@@ -1468,7 +1422,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 60,
+"score": 65,
 "id": "cucina-povera"
 },
 {
@@ -1501,7 +1455,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 60,
+"score": 65,
 "id": "viet-kitchen"
 },
 {
@@ -1534,7 +1488,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 59,
+"score": 63,
 "id": "bord"
 },
 {
@@ -1567,7 +1521,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 59,
+"score": 63,
 "id": "cong"
 },
 {
@@ -1600,7 +1554,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 59,
+"score": 63,
 "id": "eken"
 },
 {
@@ -1633,7 +1587,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 59,
+"score": 63,
 "id": "xulo"
 },
 {
@@ -1666,7 +1620,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 57,
+"score": 62,
 "id": "leijontornet"
 },
 {
@@ -1699,7 +1653,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 57,
+"score": 62,
 "id": "sandhaxan"
 },
 {
@@ -1732,7 +1686,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 57,
+"score": 62,
 "id": "sempre"
 },
 {
@@ -1765,7 +1719,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 57,
+"score": 62,
 "id": "omnipollos-hatt"
 },
 {
@@ -1798,7 +1752,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 56,
+"score": 61,
 "id": "ag"
 },
 {
@@ -1831,7 +1785,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 56,
+"score": 61,
 "id": "a-b-cafe"
 },
 {
@@ -1864,7 +1818,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 56,
+"score": 61,
 "id": "restaurang-dagmar"
 },
 {
@@ -1897,7 +1851,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 55,
+"score": 59,
 "id": "tosto"
 },
 {
@@ -1930,7 +1884,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 55,
+"score": 59,
 "id": "savoj"
 },
 {
@@ -1963,7 +1917,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 55,
+"score": 59,
 "id": "pataka"
 },
 {
@@ -1996,7 +1950,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 53,
+"score": 58,
 "id": "bistro-zissou"
 },
 {
@@ -2029,7 +1983,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 53,
+"score": 58,
 "id": "k25"
 },
 {
@@ -2062,7 +2016,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 53,
+"score": 58,
 "id": "mahalo"
 },
 {
@@ -2095,7 +2049,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 53,
+"score": 58,
 "id": "dashi"
 },
 {
@@ -2131,7 +2085,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 53,
+"score": 58,
 "id": "adam-albin"
 },
 {
@@ -2164,7 +2118,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 53,
+"score": 58,
 "id": "sushi-sho"
 },
 {
@@ -2197,7 +2151,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 53,
+"score": 58,
 "id": "ergo"
 },
 {
@@ -2230,7 +2184,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 53,
+"score": 58,
 "id": "nour"
 },
 {
@@ -2263,7 +2217,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 53,
+"score": 58,
 "id": "seafood-gastro"
 },
 {
@@ -2296,7 +2250,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 53,
+"score": 58,
 "id": "etoile"
 },
 {
@@ -2329,7 +2283,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 53,
+"score": 58,
 "id": "celeste"
 },
 {
@@ -2367,7 +2321,7 @@
 "m120": 2,
 "msrc": 2,
 "trending": false,
-"score": 53,
+"score": 58,
 "id": "emberlin"
 },
 {
@@ -2405,7 +2359,7 @@
 "m120": 2,
 "msrc": 2,
 "trending": false,
-"score": 53,
+"score": 58,
 "id": "hantverket"
 },
 {
@@ -2438,7 +2392,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 52,
+"score": 56,
 "id": "m-o-a-s"
 },
 {
@@ -2471,7 +2425,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 52,
+"score": 56,
 "id": "creme-nybrogatan"
 },
 {
@@ -2504,7 +2458,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 51,
+"score": 55,
 "id": "mamawolf"
 },
 {
@@ -2537,7 +2491,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 51,
+"score": 55,
 "id": "k-markt-garnisonen"
 },
 {
@@ -2570,7 +2524,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 49,
+"score": 53,
 "id": "lilla-ego"
 },
 {
@@ -2603,7 +2557,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 49,
+"score": 53,
 "id": "fomo"
 },
 {
@@ -2636,7 +2590,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 48,
+"score": 52,
 "id": "mancini"
 },
 {
@@ -2669,7 +2623,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 48,
+"score": 52,
 "id": "indian-street-food-och-co"
 },
 {
@@ -2702,7 +2656,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 46,
+"score": 50,
 "id": "teatergrillen"
 },
 {
@@ -2735,7 +2689,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 46,
+"score": 50,
 "id": "thongwiset"
 },
 {
@@ -2768,7 +2722,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 46,
+"score": 50,
 "id": "gaia-matbar"
 },
 {
@@ -2801,7 +2755,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 46,
+"score": 50,
 "id": "bar-ottocento"
 },
 {
@@ -2834,7 +2788,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 46,
+"score": 50,
 "id": "animo"
 },
 {
@@ -2867,8 +2821,41 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 46,
+"score": 50,
 "id": "pa-och-co"
+},
+{
+"name": "Landbyska Verket",
+"cat": "middag",
+"price": 3,
+"price_src": "Uppskattat",
+"addr": "",
+"area": "",
+"blurb": "Nyöppnad kvarterskrog bara några steg från Svampen, där den inofficiella smakprofilen skulle kunna beskrivas som “allt vi själva gillar – lite moffigt och extra gott”. Vid rodret i köket står Anton Jansson, med ett förflutet på st",
+"sources": [
+{
+"kind": "lista",
+"source": "Time Out",
+"label": "25 bästa restaurangerna 2026 – plats 24",
+"rank": 24,
+"url": "https://www.timeout.com/sv/stockholm/restauranger/stockholms-basta-restauranger"
+}
+],
+"status": null,
+"note": "",
+"price_est": true,
+"aliases": [],
+"lat": 59.336777,
+"lon": 18.071774,
+"loc": "osm",
+"web": "",
+"news": [],
+"m30": 0,
+"m120": 0,
+"msrc": 0,
+"trending": false,
+"score": 50,
+"id": "landbyska-verket"
 },
 {
 "name": "Bistrot Paname",
@@ -2900,7 +2887,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 46,
+"score": 50,
 "id": "bistrot-paname"
 },
 {
@@ -2932,7 +2919,7 @@
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 38,
+"score": 41,
 "id": "non-grata"
 },
 {
@@ -2964,7 +2951,7 @@
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 38,
+"score": 41,
 "id": "maison-d-alsace"
 },
 {
@@ -2996,8 +2983,40 @@
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 38,
+"score": 41,
 "id": "mxco"
+},
+{
+"name": "Ted",
+"cat": "middag",
+"price": 2,
+"price_src": "Lunch ca 150 kr, helgbrunch ca 170 kr (Novacircle)",
+"addr": "",
+"area": "Östermalm",
+"blurb": "",
+"sources": [],
+"status": "want",
+"note": "",
+"price_est": false,
+"aliases": [],
+"lat": 59.337953,
+"lon": 18.077367,
+"loc": "osm",
+"web": "https://www.restaurangted.se/",
+"news": [
+{
+"title": "Ted Gärdestad en stjärna på stränginstrument",
+"source": "TV4 Nyheterna",
+"date": "2026-12-02",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLTNkQTZEbkk1ZkVXMEM2dDdvbjhYcjdGTUZXMFdWNTNPNTUtNHBqa1hUbTZKRHcwTGFkYzE1MGNPSU5FUGlScWlXTk9Rem1kZVFONi1SM3ZsTF9sNDN4bUFETTFCUGxlRVBiQzc3RVhZRWM1UHBvZHVVMGxOQzJjelFkMVY3Qkxq?oc=5"
+}
+],
+"m30": 1,
+"m120": 1,
+"msrc": 1,
+"trending": false,
+"score": 41,
+"id": "ted"
 },
 {
 "name": "Kafé Söder",
@@ -3100,31 +3119,6 @@
 "trending": false,
 "score": 0,
 "id": "kanon"
-},
-{
-"name": "Ted",
-"cat": "middag",
-"price": 2,
-"price_src": "Lunch ca 150 kr, helgbrunch ca 170 kr (Novacircle)",
-"addr": "",
-"area": "Östermalm",
-"blurb": "",
-"sources": [],
-"status": "want",
-"note": "",
-"price_est": false,
-"aliases": [],
-"lat": 59.337953,
-"lon": 18.077367,
-"loc": "osm",
-"web": "https://www.restaurangted.se/",
-"news": [],
-"m30": 0,
-"m120": 0,
-"msrc": 0,
-"trending": false,
-"score": 0,
-"id": "ted"
 },
 {
 "name": "Bar Nîmes",
