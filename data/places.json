@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10",
+"updated": "2026-12-11",
 "cats": {
 "street": "Streetfood",
 "cafe": "Café & bageri",
@@ -444,6 +444,52 @@
 "id": "coco-och-carmen"
 },
 {
+"name": "Operakällaren",
+"cat": "lyx",
+"price": 4,
+"price_src": "Time Out: Avsmakningsmenyn ”Chef’s Choice” kostar 3 300 kr per person, med vinpaket tillgängligt mot en extra kostnad.",
+"addr": "Karl XII:s torg 3",
+"area": "",
+"blurb": "En av Stockholms vackraste matsalar med anor från 1787. Förr i tiden var det ett känt stammishak för operans sångare som lär ha sprungit ner hit och tagit sig en “stenborgare” (snaps med en skorpa på sidan) i pausen. På 1950-talet",
+"sources": [
+{
+"kind": "lista",
+"source": "Time Out",
+"label": "Michelinkrogarna",
+"rank": null,
+"url": "https://www.timeout.com/sv/stockholm/restauranger/michelinrestauranger-stockholm"
+}
+],
+"status": null,
+"note": "",
+"price_est": false,
+"aliases": [],
+"lat": 59.329703,
+"lon": 18.071275,
+"loc": "osm",
+"web": "https://www.operakallaren.se/",
+"news": [
+{
+"title": "Ekstedt, Ulriksdal och Operakällaren – tre hyllade julbord i Stockholm",
+"source": "Metro Mode",
+"date": "2026-11-27",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaFhpS3Q4Q3owUUJJNW5VdHVFQkg4dlF4RjcwZlFoVnVhdW9xZ2N5d2x0QW1hUzNPT2lDMmU2bTU1T3RDYUdvc1ZqbXNwcWFCamVaVkdFbzB5VzFCOGJmeWFsUU9sbmF4SUJWYTN3V2lBUnFNN3hQcTJidThnYXZlbVpMX0txYU9rZFZ4UC1ybWtzTmxZRmdEN093a1pfVkVHQVRHLUlrbTMzNVgzWnA4?oc=5"
+},
+{
+"title": "Operakällaren stänger i fem år – sista chansen före nyår",
+"source": "Metro Mode",
+"date": "2026-09-23",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ2Z2eFk2aEZ3UlhPcU9scWp3Z0RncWFTMjFzUjlKWE9jeWgzOUYtX1IwY2FjYmd1NU9GRURpZXRzbEdYNTdCTkpMai1PdWRDNVMyXzlGYmtFeDRTMXVUYVJuRDFSLXNWblJsZGoza1hGaVdDN000SzdyTjlaWGNRLUhTYjVWUE1kN25KQjRvSnRPb0NL?oc=5"
+}
+],
+"m30": 1,
+"m120": 2,
+"msrc": 1,
+"trending": false,
+"score": 74,
+"id": "operakallaren"
+},
+{
 "name": "Bar Agrikultur",
 "cat": "bar",
 "price": 3,
@@ -609,46 +655,6 @@
 "trending": false,
 "score": 71,
 "id": "800-grader-slice-shop"
-},
-{
-"name": "Operakällaren",
-"cat": "lyx",
-"price": 4,
-"price_src": "Time Out: Avsmakningsmenyn ”Chef’s Choice” kostar 3 300 kr per person, med vinpaket tillgängligt mot en extra kostnad.",
-"addr": "Karl XII:s torg 3",
-"area": "",
-"blurb": "En av Stockholms vackraste matsalar med anor från 1787. Förr i tiden var det ett känt stammishak för operans sångare som lär ha sprungit ner hit och tagit sig en “stenborgare” (snaps med en skorpa på sidan) i pausen. På 1950-talet",
-"sources": [
-{
-"kind": "lista",
-"source": "Time Out",
-"label": "Michelinkrogarna",
-"rank": null,
-"url": "https://www.timeout.com/sv/stockholm/restauranger/michelinrestauranger-stockholm"
-}
-],
-"status": null,
-"note": "",
-"price_est": false,
-"aliases": [],
-"lat": 59.329703,
-"lon": 18.071275,
-"loc": "osm",
-"web": "https://www.operakallaren.se/",
-"news": [
-{
-"title": "Operakällaren stänger i fem år – sista chansen före nyår",
-"source": "Metro Mode",
-"date": "2026-09-23",
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ2Z2eFk2aEZ3UlhPcU9scWp3Z0RncWFTMjFzUjlKWE9jeWgzOUYtX1IwY2FjYmd1NU9GRURpZXRzbEdYNTdCTkpMai1PdWRDNVMyXzlGYmtFeDRTMXVUYVJuRDFSLXNWblJsZGoza1hGaVdDN000SzdyTjlaWGNRLUhTYjVWUE1kN25KQjRvSnRPb0NL?oc=5"
-}
-],
-"m30": 0,
-"m120": 1,
-"msrc": 1,
-"trending": false,
-"score": 71,
-"id": "operakallaren"
 },
 {
 "name": "Bageri Slipen",
