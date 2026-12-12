@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-11",
+"updated": "2026-12-12",
 "cats": {
 "street": "Streetfood",
 "cafe": "Café & bageri",
@@ -66,58 +66,6 @@
 "trending": true,
 "score": 100,
 "id": "aira"
-},
-{
-"name": "La Neta",
-"cat": "street",
-"price": 1,
-"price_src": "",
-"addr": "Barnhusgatan 2",
-"area": "City & Södermalm",
-"blurb": "Stockholms bästa taquería sedan 2009. Ett par trånga lokaler där du beställer över disk, får en plastbricka med tacos på små majstortillor och letar efter ett bord som (åtminstone kring lunch) redan är upptaget. Marinerat fläsk, h",
-"sources": [
-{
-"kind": "lista",
-"source": "Time Out",
-"label": "15 bästa streetfood 2026 – plats 2",
-"rank": 2,
-"url": "https://www.timeout.com/sv/stockholm/restauranger/stockholms-basta-streetfood"
-}
-],
-"status": null,
-"note": "",
-"price_est": true,
-"aliases": [],
-"lat": 59.336626,
-"lon": 18.058159,
-"loc": "osm",
-"web": "https://www.laneta.se/",
-"news": [
-{
-"title": "La Neta etablerar sig i Miss Q på Fridhemsplan | Alecta Fastigheter AB",
-"source": "Via TT",
-"date": "2026-12-08",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZzRZM2IwalBYNkl2SjVOSmkzNnpCOXo1RzFMdDNqU3JDaUZUcmlDZ2U5NTRqY2JjaHQ4bklwSy1ySlQyWTZIWXF1TFY3cTA5OXhoU2JXdUFMU2ExdDZCWmF3ZXUyMmdvZVpnTVpRNW4xeFNJckd1MnBuLW1TbU00VW82R25VN09ILTJSczFVRnIxcjFibEdVU2pXbTUyMDZ1NEFqRzJzN3JMSWhXWURFY05UZEtSY2M?oc=5"
-},
-{
-"title": "La Neta med bageri till Miss Q på Kungsholmen",
-"source": "Fastighetsnytt",
-"date": "2026-12-08",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdTFzd3ZEa2NaeW5yUVNFaGRrY1BmaGhuT1VRU1BmOUtiY1dGZ0IxYlBjY3MtU25CTlFQV2pRTnVJdmt2V3FkSjk1S0gzVkNFSHRIOXdjYW5FVjVaYmhWMDh4RmNVQkVHeU5JQ203enFLYVdtdnFZQUxxZGQtbW1PWWdmZGdTZlg5S1hfM0lVWlJMSVZfRmYwN2w4amU5bGRFaXVB?oc=5"
-},
-{
-"title": "La Neta med bageri till Kungsholmen",
-"source": "Fastighetsnytt",
-"date": "2026-12-08",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbENNUDQ2Mkx0TGlqT0hKS0c2YnNpTVp2Z3RKQVZRVjc4Y21LeVFpLWVXUmtmYzVCZTFZREJkTTAzOVBmZVlPM1czTVpVYnhWSDc2bnh0em9JUDBsQzU4SUp6VWU5ZTJBaVdScUxwSEE3ejZJRTVSdXNuYlhoTENPOEZJWjRaSTRkWVh1dlN5eXJXSmlJV3c?oc=5"
-}
-],
-"m30": 3,
-"m120": 3,
-"msrc": 2,
-"trending": true,
-"score": 93,
-"id": "la-neta"
 },
 {
 "name": "Liv",
@@ -360,6 +308,92 @@
 "trending": false,
 "score": 83,
 "id": "ett-hem"
+},
+{
+"name": "La Neta",
+"cat": "street",
+"price": 1,
+"price_src": "",
+"addr": "Barnhusgatan 2",
+"area": "City & Södermalm",
+"blurb": "Stockholms bästa taquería sedan 2009. Ett par trånga lokaler där du beställer över disk, får en plastbricka med tacos på små majstortillor och letar efter ett bord som (åtminstone kring lunch) redan är upptaget. Marinerat fläsk, h",
+"sources": [
+{
+"kind": "lista",
+"source": "Time Out",
+"label": "15 bästa streetfood 2026 – plats 2",
+"rank": 2,
+"url": "https://www.timeout.com/sv/stockholm/restauranger/stockholms-basta-streetfood"
+}
+],
+"status": null,
+"note": "",
+"price_est": true,
+"aliases": [],
+"lat": 59.336626,
+"lon": 18.058159,
+"loc": "osm",
+"web": "https://www.laneta.se/",
+"news": [
+{
+"title": "La Neta etablerar sig i Miss Q på Fridhemsplan | Alecta Fastigheter AB",
+"source": "Via TT",
+"date": "2026-12-08",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZzRZM2IwalBYNkl2SjVOSmkzNnpCOXo1RzFMdDNqU3JDaUZUcmlDZ2U5NTRqY2JjaHQ4bklwSy1ySlQyWTZIWXF1TFY3cTA5OXhoU2JXdUFMU2ExdDZCWmF3ZXUyMmdvZVpnTVpRNW4xeFNJckd1MnBuLW1TbU00VW82R25VN09ILTJSczFVRnIxcjFibEdVU2pXbTUyMDZ1NEFqRzJzN3JMSWhXWURFY05UZEtSY2M?oc=5"
+}
+],
+"m30": 1,
+"m120": 1,
+"msrc": 1,
+"trending": false,
+"score": 81,
+"id": "la-neta"
+},
+{
+"name": "Teatergrillen",
+"cat": "middag",
+"price": 3,
+"price_src": "Time Out: Förvänta dig att betala runt 700–1000 kronor per person.",
+"addr": "Nybrogatan 3",
+"area": "",
+"blurb": "En av Stockholms mest ikoniska restauranger, öppnad 1945 av den legendariske kocken och den svenska husmanskostens fader Tore Wretman, granne med nationalscenen Dramaten på Nybrogatan (därav namnet). Interiören, ritad 1968 av Yngv",
+"sources": [
+{
+"kind": "lista",
+"source": "Time Out",
+"label": "25 bästa restaurangerna 2026 – plats 16",
+"rank": 16,
+"url": "https://www.timeout.com/sv/stockholm/restauranger/stockholms-basta-restauranger"
+}
+],
+"status": null,
+"note": "",
+"price_est": false,
+"aliases": [],
+"lat": 59.333711,
+"lon": 18.076362,
+"loc": "osm",
+"web": "https://teatergrillen.se/",
+"news": [
+{
+"title": "Anitha Clemence sexuellt ofredad på Teatergrillen – man döms",
+"source": "Stoppa Pressarna",
+"date": "2026-12-12",
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOenhva2NyRU1GYk4xYWVVRVFMSDdqNXg0dWJpMkNXTk1nbVFpM3hCT1hoWkNDZFFQZE10ajVmWTVNaFVtTjZMSGNWTGIwNi03a1Eta2g5MEh3WmVES3htLThIa3RDdFdRZ251Q3Bpa2tBMG9scFpDTXRrTVFaZjYzeQ?oc=5"
+},
+{
+"title": "Man tog på Clemences bröst på Teatergrillen – hamnade själv i fyllecell",
+"source": "Expressen",
+"date": "2026-12-11",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZWRwYVJlZVJWRXVUaFRhM0cxVVQ4LVpBWXpKNzFjVjZWQmdzTXZwUmlXOU92T3JmREFaYTNPMml5NVVxUlNNeHd0TXJIbmZmMmxlVWZfTzY0bUtUeEZkejdnd29Wc3R3NkM1TG1RelVWaXlFblFueHZOS2FUcVdsbkJzcFJhUk5NU196bUtOdklyWkFX?oc=5"
+}
+],
+"m30": 2,
+"m120": 2,
+"msrc": 2,
+"trending": true,
+"score": 76,
+"id": "teatergrillen"
 },
 {
 "name": "Gondolen",
@@ -815,10 +849,10 @@
 "web": "https://www.nektarstockholm.com/",
 "news": [
 {
-"title": "Nektar – befriande old school",
-"source": "Dagens Nyheter",
-"date": "2026-08-13",
-"link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4TmI4NGE0Nm9ZdGVadTlOZWhyUzZ0REk2c3YxelFTM3gtOU15WDU0dVR2RXR4UW5Nb1RfVVBMMnpFQXNZbjlTUTREWTJwa3JOci1FNEo3Z2FlUDRoS2NvV253?oc=5"
+"title": "Nektar: ”Vi vill få det att kännas mer på riktigt varje gång” | P3 med",
+"source": "Sveriges Radio",
+"date": "2026-08-22",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSjlaZGc4MVBDYWJucEVLT1BoLUdQdEpwTlRmXzFlTjFLdEpEU2hqdjhjMGRwWTZ2Yk9ZeDhMOXZqN3NEeTRvWGx6ZTQyenp2MlZ3bVc2bmNBNC1ocXg1RFF0d0VjUG9WbFh6LUFNb0ZlOTNkN1I1eExtRDZmenVzbndXNDZkdFBoaHJfZGZGQjBrS3NpaTFQRzBYUQ?oc=5"
 }
 ],
 "m30": 0,
@@ -2633,39 +2667,6 @@
 "id": "indian-street-food-och-co"
 },
 {
-"name": "Teatergrillen",
-"cat": "middag",
-"price": 3,
-"price_src": "Time Out: Förvänta dig att betala runt 700–1000 kronor per person.",
-"addr": "Nybrogatan 3",
-"area": "",
-"blurb": "En av Stockholms mest ikoniska restauranger, öppnad 1945 av den legendariske kocken och den svenska husmanskostens fader Tore Wretman, granne med nationalscenen Dramaten på Nybrogatan (därav namnet). Interiören, ritad 1968 av Yngv",
-"sources": [
-{
-"kind": "lista",
-"source": "Time Out",
-"label": "25 bästa restaurangerna 2026 – plats 16",
-"rank": 16,
-"url": "https://www.timeout.com/sv/stockholm/restauranger/stockholms-basta-restauranger"
-}
-],
-"status": null,
-"note": "",
-"price_est": false,
-"aliases": [],
-"lat": 59.333711,
-"lon": 18.076362,
-"loc": "osm",
-"web": "https://teatergrillen.se/",
-"news": [],
-"m30": 0,
-"m120": 0,
-"msrc": 0,
-"trending": false,
-"score": 50,
-"id": "teatergrillen"
-},
-{
 "name": "Thongwiset",
 "cat": "street",
 "price": 1,
@@ -2949,7 +2950,7 @@
 {
 "title": "Maison d'Alsace: Genuin fransk bistro som förvaltar det kulinariska arvet",
 "source": "Dagens Nyheter",
-"date": "2026-11-06",
+"date": "2026-11-09",
 "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQlFfbkdLeldVc01uYmRKNTlJNm1ZdW1sMW05VEF1R2pYaEVFcnQ2Y21PREVncy1KRnc3bTNiQTlFRUtITTJVd1AzSnB0Vm1sMm5Td01yZEZKSE03SFlrbzZGX2hpVXhKaVZkSFlBNklDb1JzUmtnLS1aN21lNFZZMDR5Z01xTk85T2xZazlScHQ2NHBpclYtaVpudlJZV00?oc=5"
 }
 ],
