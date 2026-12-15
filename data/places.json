@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14",
+"updated": "2026-12-15",
 "cats": {
 "street": "Streetfood",
 "cafe": "Café & bageri",
@@ -210,58 +210,6 @@
 "trending": false,
 "score": 87,
 "id": "lennart-och-bror-fisk"
-},
-{
-"name": "Ekstedt",
-"cat": "lyx",
-"price": 4,
-"price_src": "Time Out: Räkna med att betala cirka 5 200 kronor för en avsmakningsmeny med tillhörande dryckespaket.",
-"addr": "Humlegårdsgatan 17",
-"area": "City",
-"blurb": "Matlagning över öppen eld, signerad den erkända kocken Niklas Ekstedt. Hans finkrog ligger ett stenkast från Stureplan men väl därinne förflyttas man till en gastronomisk gillestuga i Jämtland. Avsmakningsmenyn sker i flera etappe",
-"sources": [
-{
-"kind": "lista",
-"source": "Time Out",
-"label": "Michelinkrogarna",
-"rank": null,
-"url": "https://www.timeout.com/sv/stockholm/restauranger/michelinrestauranger-stockholm"
-}
-],
-"status": null,
-"note": "",
-"price_est": false,
-"aliases": [],
-"lat": 59.336736,
-"lon": 18.074844,
-"loc": "osm",
-"web": "https://ekstedt.nu/",
-"news": [
-{
-"title": "Lars Jesper Ekstedt - Fly Me To The Moon av Frank Sinatra (hela audition 2020)",
-"source": "TV4 Nyheterna",
-"date": "2026-12-08",
-"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjJJNk9QMm5nMy1kaEpzOThJMHRnWjFGUjQtaDNPVjNLUFdmNGE1VTBWQU1yRnlHRnIwZ3VXQVNmZllEMlJvWXZicGwyNTdaZTFzc2VUUFdKSkEzTEZWYzM4UnVUcmNuZE02Nkowbnh0aThsZldKT2stNmV3NThnT1oyMm52ajVXRmF0NFl5RzU3aEVyXzBlWXlHUFZEb1NqVllVbDduQ0lvNTVPdERJMVR1cHFfMGNXRDZJVmQ4RkE?oc=5"
-},
-{
-"title": "Ekstedt, Ulriksdal och Operakällaren – tre hyllade julbord i Stockholm",
-"source": "Metro Mode",
-"date": "2026-11-27",
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaFhpS3Q4Q3owUUJJNW5VdHVFQkg4dlF4RjcwZlFoVnVhdW9xZ2N5d2x0QW1hUzNPT2lDMmU2bTU1T3RDYUdvc1ZqbXNwcWFCamVaVkdFbzB5VzFCOGJmeWFsUU9sbmF4SUJWYTN3V2lBUnFNN3hQcTJidThnYXZlbVpMX0txYU9rZFZ4UC1ybWtzTmxZRmdEN093a1pfVkVHQVRHLUlrbTMzNVgzWnA4?oc=5"
-},
-{
-"title": "Ny jury i Sveriges mästerkock – Sjöstedt, Ekstedt och Nordström",
-"source": "Metro Mode",
-"date": "2026-09-21",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNWthTTNuU2t6M0tQSF9INGxxMnJDN1VNM1AyeUxDOThjS29pcWlMOEM3NmZ6YVMwREx0WlJHcDR6eVVaRUNKSEU4QUdPa1Z2Q2xHNGY3Vzc1TFUybWRNYzMyQ1BKYWU5eDE2dWRLTFJZcVl4Q25jNHQ0TTlsWVZZVXV6Y2wzLWZ4NVdnTWRvclhsWnZLaktCbEUzWQ?oc=5"
-}
-],
-"m30": 2,
-"m120": 3,
-"msrc": 2,
-"trending": true,
-"score": 84,
-"id": "ekstedt"
 },
 {
 "name": "Ett Hem",
@@ -476,6 +424,52 @@
 "trending": false,
 "score": 74,
 "id": "coco-och-carmen"
+},
+{
+"name": "Ekstedt",
+"cat": "lyx",
+"price": 4,
+"price_src": "Time Out: Räkna med att betala cirka 5 200 kronor för en avsmakningsmeny med tillhörande dryckespaket.",
+"addr": "Humlegårdsgatan 17",
+"area": "City",
+"blurb": "Matlagning över öppen eld, signerad den erkända kocken Niklas Ekstedt. Hans finkrog ligger ett stenkast från Stureplan men väl därinne förflyttas man till en gastronomisk gillestuga i Jämtland. Avsmakningsmenyn sker i flera etappe",
+"sources": [
+{
+"kind": "lista",
+"source": "Time Out",
+"label": "Michelinkrogarna",
+"rank": null,
+"url": "https://www.timeout.com/sv/stockholm/restauranger/michelinrestauranger-stockholm"
+}
+],
+"status": null,
+"note": "",
+"price_est": false,
+"aliases": [],
+"lat": 59.336736,
+"lon": 18.074844,
+"loc": "osm",
+"web": "https://ekstedt.nu/",
+"news": [
+{
+"title": "Ekstedt, Ulriksdal och Operakällaren – tre hyllade julbord i Stockholm",
+"source": "Metro Mode",
+"date": "2026-11-27",
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaFhpS3Q4Q3owUUJJNW5VdHVFQkg4dlF4RjcwZlFoVnVhdW9xZ2N5d2x0QW1hUzNPT2lDMmU2bTU1T3RDYUdvc1ZqbXNwcWFCamVaVkdFbzB5VzFCOGJmeWFsUU9sbmF4SUJWYTN3V2lBUnFNN3hQcTJidThnYXZlbVpMX0txYU9rZFZ4UC1ybWtzTmxZRmdEN093a1pfVkVHQVRHLUlrbTMzNVgzWnA4?oc=5"
+},
+{
+"title": "Ny jury i Sveriges mästerkock – Sjöstedt, Ekstedt och Nordström",
+"source": "Metro Mode",
+"date": "2026-09-21",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNWthTTNuU2t6M0tQSF9INGxxMnJDN1VNM1AyeUxDOThjS29pcWlMOEM3NmZ6YVMwREx0WlJHcDR6eVVaRUNKSEU4QUdPa1Z2Q2xHNGY3Vzc1TFUybWRNYzMyQ1BKYWU5eDE2dWRLTFJZcVl4Q25jNHQ0TTlsWVZZVXV6Y2wzLWZ4NVdnTWRvclhsWnZLaktCbEUzWQ?oc=5"
+}
+],
+"m30": 1,
+"m120": 2,
+"msrc": 1,
+"trending": false,
+"score": 74,
+"id": "ekstedt"
 },
 {
 "name": "Operakällaren",
@@ -2327,44 +2321,6 @@
 "id": "celeste"
 },
 {
-"name": "Emberlin",
-"cat": "lyx",
-"price": 4,
-"price_src": "Uppskattat – Frantzéns grillkrog vid Stureplan",
-"addr": "Stureplan 2",
-"area": "Östermalm",
-"blurb": "Björn Frantzéns nya grillkrog vid Stureplan – en av höstens mest omskrivna öppningar.",
-"sources": [],
-"status": null,
-"note": "",
-"price_est": true,
-"aliases": [],
-"lat": 59.3357202,
-"lon": 18.0732836,
-"loc": "adress",
-"web": "",
-"news": [
-{
-"title": "Björn Frantzéns Emberlin öppnar på Stureplan – grill, cocktails och dj",
-"source": "Metro Mode",
-"date": "2026-10-21",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcnhxREdZUDN3QTNSQmsxeGtBVzFpZk5JajBkU0tHdEZnSzlMNmU3bVNSVjdPU1NUXzktVXpLOC1sZVlhcE5kZzJVQW4xdlJwcnhvS2U0bFlRZjVyNUdEdUp1NnNDVS1xUVFzMGo0el9xLVBnOVhrY1l0OUtOTzFrdmtkRm9hT0RaYm9ZeU1fRjZla19sZTJXNGtPVkptUVBvb21acFVR?oc=5"
-},
-{
-"title": "Äntligen öppnar Björn Frantzéns nya restaurang Emberlin",
-"source": "ELLE",
-"date": "2026-10-13",
-"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQblhiQ2tCcXgwTGFaM2ljRlNxM2x3S04zaThHT3NCcUgwRTJ1M1pVaWhxNldLUVNnVFNZUUE2YjFMRWZWdTEyTEtoT0E4V3poSFRRd1NnNVJZYnBHb29iSjBBemQtWHRackVjbzI0Ump1ZGRrMVBTOVBlQ29CdTZVLXVjcEVjXzU0QmU2Z2pEamJiVXBk?oc=5"
-}
-],
-"m30": 0,
-"m120": 2,
-"msrc": 2,
-"trending": false,
-"score": 58,
-"id": "emberlin"
-},
-{
 "name": "Hantverket",
 "cat": "middag",
 "price": 3,
@@ -2896,6 +2852,38 @@
 "trending": false,
 "score": 50,
 "id": "bistrot-paname"
+},
+{
+"name": "Emberlin",
+"cat": "lyx",
+"price": 4,
+"price_src": "Uppskattat – Frantzéns grillkrog vid Stureplan",
+"addr": "Stureplan 2",
+"area": "Östermalm",
+"blurb": "Björn Frantzéns nya grillkrog vid Stureplan – en av höstens mest omskrivna öppningar.",
+"sources": [],
+"status": null,
+"note": "",
+"price_est": true,
+"aliases": [],
+"lat": 59.3357202,
+"lon": 18.0732836,
+"loc": "adress",
+"web": "",
+"news": [
+{
+"title": "Äntligen öppnar Björn Frantzéns nya restaurang Emberlin",
+"source": "ELLE",
+"date": "2026-10-13",
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQblhiQ2tCcXgwTGFaM2ljRlNxM2x3S04zaThHT3NCcUgwRTJ1M1pVaWhxNldLUVNnVFNZUUE2YjFMRWZWdTEyTEtoT0E4V3poSFRRd1NnNVJZYnBHb29iSjBBemQtWHRackVjbzI0Ump1ZGRrMVBTOVBlQ29CdTZVLXVjcEVjXzU0QmU2Z2pEamJiVXBk?oc=5"
+}
+],
+"m30": 0,
+"m120": 1,
+"msrc": 1,
+"trending": false,
+"score": 41,
+"id": "emberlin"
 },
 {
 "name": "Non Grata",
