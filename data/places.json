@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17",
+"updated": "2026-12-18",
 "cats": {
 "street": "Streetfood",
 "cafe": "Café & bageri",
@@ -296,46 +296,6 @@
 "trending": false,
 "score": 82,
 "id": "ruth"
-},
-{
-"name": "La Neta",
-"cat": "street",
-"price": 1,
-"price_src": "",
-"addr": "Barnhusgatan 2",
-"area": "City & Södermalm",
-"blurb": "Stockholms bästa taquería sedan 2009. Ett par trånga lokaler där du beställer över disk, får en plastbricka med tacos på små majstortillor och letar efter ett bord som (åtminstone kring lunch) redan är upptaget. Marinerat fläsk, h",
-"sources": [
-{
-"kind": "lista",
-"source": "Time Out",
-"label": "15 bästa streetfood 2026 – plats 2",
-"rank": 2,
-"url": "https://www.timeout.com/sv/stockholm/restauranger/stockholms-basta-streetfood"
-}
-],
-"status": null,
-"note": "",
-"price_est": true,
-"aliases": [],
-"lat": 59.336626,
-"lon": 18.058159,
-"loc": "osm",
-"web": "https://www.laneta.se/",
-"news": [
-{
-"title": "La Neta etablerar sig i Miss Q på Fridhemsplan | Alecta Fastigheter AB",
-"source": "Via TT",
-"date": "2026-12-08",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZzRZM2IwalBYNkl2SjVOSmkzNnpCOXo1RzFMdDNqU3JDaUZUcmlDZ2U5NTRqY2JjaHQ4bklwSy1ySlQyWTZIWXF1TFY3cTA5OXhoU2JXdUFMU2ExdDZCWmF3ZXUyMmdvZVpnTVpRNW4xeFNJckd1MnBuLW1TbU00VW82R25VN09ILTJSczFVRnIxcjFibEdVU2pXbTUyMDZ1NEFqRzJzN3JMSWhXWURFY05UZEtSY2M?oc=5"
-}
-],
-"m30": 1,
-"m120": 1,
-"msrc": 1,
-"trending": false,
-"score": 81,
-"id": "la-neta"
 },
 {
 "name": "Teatergrillen",
@@ -692,6 +652,79 @@
 "id": "800-grader-slice-shop"
 },
 {
+"name": "Ergo",
+"cat": "lyx",
+"price": 4,
+"price_src": "Time Out: Räkna med att betala cirka 4500 kronor för en avsmakningsmeny på kvällen med tillhörande dryckespaket.",
+"addr": "Artillerigatan 14",
+"area": "Östermalm",
+"blurb": "Petter Johansson jobbade i många år på restaurang Frantzén (med tre stjärnor) och har varit med och öppnat deras syskonkrogar utomlands.",
+"sources": [
+{
+"kind": "lista",
+"source": "Time Out",
+"label": "Michelinkrogarna",
+"rank": null,
+"url": "https://www.timeout.com/sv/stockholm/restauranger/michelinrestauranger-stockholm"
+}
+],
+"status": null,
+"note": "",
+"price_est": false,
+"aliases": [],
+"lat": 59.333701,
+"lon": 18.080913,
+"loc": "osm",
+"web": "https://www.restaurantergo.se",
+"news": [
+{
+"title": "Ergo: Hur kan så mycket smak rymmas i en munsbit?",
+"source": "Svenska Dagbladet",
+"date": "2026-10-19",
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TY2VIcEd6REUxRUpuY00zSXJPVWpJM1dzQUJ6NnJSbWJzUkJIQUJJR2JFSmJPVGdlTUcxa0VYTkdicG16d2JKZERwQjdOVmVPYk0zVE5idmRkSjdDZ2JEcHlnLVdfMUwzdEtyb3d3N2ozRm54N1R1NHNB?oc=5"
+}
+],
+"m30": 0,
+"m120": 1,
+"msrc": 1,
+"trending": false,
+"score": 71,
+"id": "ergo"
+},
+{
+"name": "La Neta",
+"cat": "street",
+"price": 1,
+"price_src": "",
+"addr": "Barnhusgatan 2",
+"area": "City & Södermalm",
+"blurb": "Stockholms bästa taquería sedan 2009. Ett par trånga lokaler där du beställer över disk, får en plastbricka med tacos på små majstortillor och letar efter ett bord som (åtminstone kring lunch) redan är upptaget. Marinerat fläsk, h",
+"sources": [
+{
+"kind": "lista",
+"source": "Time Out",
+"label": "15 bästa streetfood 2026 – plats 2",
+"rank": 2,
+"url": "https://www.timeout.com/sv/stockholm/restauranger/stockholms-basta-streetfood"
+}
+],
+"status": null,
+"note": "",
+"price_est": true,
+"aliases": [],
+"lat": 59.336626,
+"lon": 18.058159,
+"loc": "osm",
+"web": "https://www.laneta.se/",
+"news": [],
+"m30": 0,
+"m120": 0,
+"msrc": 0,
+"trending": false,
+"score": 70,
+"id": "la-neta"
+},
+{
 "name": "Bageri Slipen",
 "cat": "cafe",
 "price": 1,
@@ -822,46 +855,6 @@
 "trending": false,
 "score": 68,
 "id": "miyakodori"
-},
-{
-"name": "Nektar",
-"cat": "middag",
-"price": 3,
-"price_src": "Time Out: Räkna med att betala cirka 600-800 kronor för två till tre rätter och två glas vin.",
-"addr": "Rörstrandsgatan 12",
-"area": "",
-"blurb": "Vid blotta anblicken så kan man lätt stoppa stället i vinbarsfacket. Men väl inne så märker man att maten vill stjäla minst lika mycket fokus. Nässelpaj, ja tack! Friterad kycklingmousseline i briochebröd, ohmygod! Pannkakstårta, ",
-"sources": [
-{
-"kind": "lista",
-"source": "Time Out",
-"label": "25 bästa restaurangerna 2026 – plats 13",
-"rank": 13,
-"url": "https://www.timeout.com/sv/stockholm/restauranger/stockholms-basta-restauranger"
-}
-],
-"status": null,
-"note": "",
-"price_est": false,
-"aliases": [],
-"lat": 59.34008,
-"lon": 18.033978,
-"loc": "osm",
-"web": "https://www.nektarstockholm.com/",
-"news": [
-{
-"title": "Nektar: ”Vi vill få det att kännas mer på riktigt varje gång” | P3 med",
-"source": "Sveriges Radio",
-"date": "2026-08-22",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSjlaZGc4MVBDYWJucEVLT1BoLUdQdEpwTlRmXzFlTjFLdEpEU2hqdjhjMGRwWTZ2Yk9ZeDhMOXZqN3NEeTRvWGx6ZTQyenp2MlZ3bVc2bmNBNC1ocXg1RFF0d0VjUG9WbFh6LUFNb0ZlOTNkN1I1eExtRDZmenVzbndXNDZkdFBoaHJfZGZGQjBrS3NpaTFQRzBYUQ?oc=5"
-}
-],
-"m30": 0,
-"m120": 1,
-"msrc": 1,
-"trending": false,
-"score": 68,
-"id": "nektar"
 },
 {
 "name": "Ta'ameya",
@@ -2163,39 +2156,6 @@
 "id": "sushi-sho"
 },
 {
-"name": "Ergo",
-"cat": "lyx",
-"price": 4,
-"price_src": "Time Out: Räkna med att betala cirka 4500 kronor för en avsmakningsmeny på kvällen med tillhörande dryckespaket.",
-"addr": "Artillerigatan 14",
-"area": "Östermalm",
-"blurb": "Petter Johansson jobbade i många år på restaurang Frantzén (med tre stjärnor) och har varit med och öppnat deras syskonkrogar utomlands.",
-"sources": [
-{
-"kind": "lista",
-"source": "Time Out",
-"label": "Michelinkrogarna",
-"rank": null,
-"url": "https://www.timeout.com/sv/stockholm/restauranger/michelinrestauranger-stockholm"
-}
-],
-"status": null,
-"note": "",
-"price_est": false,
-"aliases": [],
-"lat": 59.333701,
-"lon": 18.080913,
-"loc": "osm",
-"web": "https://www.restaurantergo.se",
-"news": [],
-"m30": 0,
-"m120": 0,
-"msrc": 0,
-"trending": false,
-"score": 58,
-"id": "ergo"
-},
-{
 "name": "Nour",
 "cat": "lyx",
 "price": 4,
@@ -2468,6 +2428,39 @@
 "trending": false,
 "score": 56,
 "id": "creme-nybrogatan"
+},
+{
+"name": "Nektar",
+"cat": "middag",
+"price": 3,
+"price_src": "Time Out: Räkna med att betala cirka 600-800 kronor för två till tre rätter och två glas vin.",
+"addr": "Rörstrandsgatan 12",
+"area": "",
+"blurb": "Vid blotta anblicken så kan man lätt stoppa stället i vinbarsfacket. Men väl inne så märker man att maten vill stjäla minst lika mycket fokus. Nässelpaj, ja tack! Friterad kycklingmousseline i briochebröd, ohmygod! Pannkakstårta, ",
+"sources": [
+{
+"kind": "lista",
+"source": "Time Out",
+"label": "25 bästa restaurangerna 2026 – plats 13",
+"rank": 13,
+"url": "https://www.timeout.com/sv/stockholm/restauranger/stockholms-basta-restauranger"
+}
+],
+"status": null,
+"note": "",
+"price_est": false,
+"aliases": [],
+"lat": 59.34008,
+"lon": 18.033978,
+"loc": "osm",
+"web": "https://www.nektarstockholm.com/",
+"news": [],
+"m30": 0,
+"m120": 0,
+"msrc": 0,
+"trending": false,
+"score": 55,
+"id": "nektar"
 },
 {
 "name": "MamaWolf",
