@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19",
+"updated": "2026-12-20",
 "cats": {
 "street": "Streetfood",
 "cafe": "Café & bageri",
@@ -60,10 +60,10 @@
 "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcTd2TVMyWm1VdE5fOHg3VmtlaFIxSkNRb01pZnhxcG9HQ2tfVFhMckZUOVM3UFh2bThDY2lKUEZGcTNCMV9FZ3EtY1dCckxWTWFxdTZ1Qk1ZUEZjN3FpdU15d09qVWNmcXdmVVJNc1JhU1JsWnViNUxaQTJqTHNwel9IUUFLV0owREh2MzJJS2F5MWlXQ2czSEw5LVhtZw?oc=5"
 }
 ],
-"m30": 4,
+"m30": 1,
 "m120": 4,
 "msrc": 4,
-"trending": true,
+"trending": false,
 "score": 100,
 "id": "aira"
 },
@@ -104,19 +104,13 @@
 "source": "Fooddayme",
 "date": "2026-12-03",
 "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb1ZaSGxiSlB2eTZpSmlmY1lLbnNWeWh1QmJjMWJfUWQ1dENwYVRyVndsaUl3Y2tPSWJvTFVZbi1kMmY3Y3QyNTlVNWN3WUJNZW9tM0xpTzhBcUlLNXhzbkxKN0dGSE1PcU9mNENkRFl1bkRySmZPcERkcThWaGl3M0JzMjFIQS1wZERBaTVTNnFUNWdRVFUwbW1YZGlDQQ?oc=5"
-},
-{
-"title": "Görvälns Slott får 19,9 av 20 – delar toppen med Ett Hem",
-"source": "Fooddayme",
-"date": "2026-10-02",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQek01X1B2aDBTcU4tdTQ1aGJ3VXJLQzkyVDBKWXoyUlEwUWN5RTNrVUxSTExheDJuQjZaVXFEWnllMDJhLUcwZjA4c0VycDJIZ3VVM1BMR1A0ZlIzNzN2cDZKTWFDc19oeVNUTTdxeDk0dXVFVEI3QW15S1FwOG5CSGl3eDBoRGtYWHdNY1pSbFRxY2dPTUY2ZXhCVWhYQXIwZGE4?oc=5"
 }
 ],
 "m30": 2,
-"m120": 3,
+"m120": 2,
 "msrc": 2,
 "trending": true,
-"score": 93,
+"score": 90,
 "id": "ett-hem"
 },
 {
@@ -170,6 +164,52 @@
 "trending": false,
 "score": 90,
 "id": "liv"
+},
+{
+"name": "La Neta",
+"cat": "street",
+"price": 1,
+"price_src": "",
+"addr": "Barnhusgatan 2",
+"area": "City & Södermalm",
+"blurb": "Stockholms bästa taquería sedan 2009. Ett par trånga lokaler där du beställer över disk, får en plastbricka med tacos på små majstortillor och letar efter ett bord som (åtminstone kring lunch) redan är upptaget. Marinerat fläsk, h",
+"sources": [
+{
+"kind": "lista",
+"source": "Time Out",
+"label": "15 bästa streetfood 2026 – plats 2",
+"rank": 2,
+"url": "https://www.timeout.com/sv/stockholm/restauranger/stockholms-basta-streetfood"
+}
+],
+"status": null,
+"note": "",
+"price_est": true,
+"aliases": [],
+"lat": 59.336626,
+"lon": 18.058159,
+"loc": "osm",
+"web": "https://www.laneta.se/",
+"news": [
+{
+"title": "La Neta etablerar sig i Miss Q på Fridhemsplan | Alecta Fastigheter AB",
+"source": "Via TT",
+"date": "2026-12-08",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZzRZM2IwalBYNkl2SjVOSmkzNnpCOXo1RzFMdDNqU3JDaUZUcmlDZ2U5NTRqY2JjaHQ4bklwSy1ySlQyWTZIWXF1TFY3cTA5OXhoU2JXdUFMU2ExdDZCWmF3ZXUyMmdvZVpnTVpRNW4xeFNJckd1MnBuLW1TbU00VW82R25VN09ILTJSczFVRnIxcjFibEdVU2pXbTUyMDZ1NEFqRzJzN3JMSWhXWURFY05UZEtSY2M?oc=5"
+},
+{
+"title": "La Neta med bageri till Miss Q på Kungsholmen",
+"source": "Fastighetsnytt",
+"date": "2026-12-08",
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdTFzd3ZEa2NaeW5yUVNFaGRrY1BmaGhuT1VRU1BmOUtiY1dGZ0IxYlBjY3MtU25CTlFQV2pRTnVJdmt2V3FkSjk1S0gzVkNFSHRIOXdjYW5FVjVaYmhWMDh4RmNVQkVHeU5JQ203enFLYVdtdnFZQUxxZGQtbW1PWWdmZGdTZlg5S1hfM0lVWlJMSVZfRmYwN2w4amU5bGRFaXVB?oc=5"
+}
+],
+"m30": 2,
+"m120": 2,
+"msrc": 2,
+"trending": true,
+"score": 90,
+"id": "la-neta"
 },
 {
 "name": "Pom Friterie",
@@ -302,46 +342,6 @@
 "trending": false,
 "score": 82,
 "id": "ruth"
-},
-{
-"name": "La Neta",
-"cat": "street",
-"price": 1,
-"price_src": "",
-"addr": "Barnhusgatan 2",
-"area": "City & Södermalm",
-"blurb": "Stockholms bästa taquería sedan 2009. Ett par trånga lokaler där du beställer över disk, får en plastbricka med tacos på små majstortillor och letar efter ett bord som (åtminstone kring lunch) redan är upptaget. Marinerat fläsk, h",
-"sources": [
-{
-"kind": "lista",
-"source": "Time Out",
-"label": "15 bästa streetfood 2026 – plats 2",
-"rank": 2,
-"url": "https://www.timeout.com/sv/stockholm/restauranger/stockholms-basta-streetfood"
-}
-],
-"status": null,
-"note": "",
-"price_est": true,
-"aliases": [],
-"lat": 59.336626,
-"lon": 18.058159,
-"loc": "osm",
-"web": "https://www.laneta.se/",
-"news": [
-{
-"title": "La Neta etablerar sig i Miss Q på Fridhemsplan | Alecta Fastigheter AB",
-"source": "Via TT",
-"date": "2026-12-08",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZzRZM2IwalBYNkl2SjVOSmkzNnpCOXo1RzFMdDNqU3JDaUZUcmlDZ2U5NTRqY2JjaHQ4bklwSy1ySlQyWTZIWXF1TFY3cTA5OXhoU2JXdUFMU2ExdDZCWmF3ZXUyMmdvZVpnTVpRNW4xeFNJckd1MnBuLW1TbU00VW82R25VN09ILTJSczFVRnIxcjFibEdVU2pXbTUyMDZ1NEFqRzJzN3JMSWhXWURFY05UZEtSY2M?oc=5"
-}
-],
-"m30": 1,
-"m120": 1,
-"msrc": 1,
-"trending": false,
-"score": 81,
-"id": "la-neta"
 },
 {
 "name": "Teatergrillen",
