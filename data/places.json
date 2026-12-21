@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20",
+"updated": "2026-12-21",
 "cats": {
 "street": "Streetfood",
 "cafe": "Café & bageri",
@@ -60,7 +60,7 @@
 "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcTd2TVMyWm1VdE5fOHg3VmtlaFIxSkNRb01pZnhxcG9HQ2tfVFhMckZUOVM3UFh2bThDY2lKUEZGcTNCMV9FZ3EtY1dCckxWTWFxdTZ1Qk1ZUEZjN3FpdU15d09qVWNmcXdmVVJNc1JhU1JsWnViNUxaQTJqTHNwel9IUUFLV0owREh2MzJJS2F5MWlXQ2czSEw5LVhtZw?oc=5"
 }
 ],
-"m30": 1,
+"m30": 0,
 "m120": 4,
 "msrc": 4,
 "trending": false,
@@ -2345,6 +2345,44 @@
 "id": "celeste"
 },
 {
+"name": "MXCO",
+"cat": "middag",
+"price": 3,
+"price_src": "Uppskattat",
+"addr": "Klarabergsviadukten 70",
+"area": "City",
+"blurb": "Prisad i Mexiko och utsedd till en av världens främsta mexikanska restauranger (nov 2026).",
+"sources": [],
+"status": null,
+"note": "",
+"price_est": true,
+"aliases": [],
+"lat": 59.3311805,
+"lon": 18.0571328,
+"loc": "adress",
+"web": "",
+"news": [
+{
+"title": "Efter bara två år – nu prisas MXCO i Mexiko",
+"source": "RS & FastFood",
+"date": "2026-12-01",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcFlzcHZNc1U5SGNXWVRZYVBZRWdMX1QzQlNTTm5zby1QaXhVZXJXTlc2ekFfTC1KSDRaXzB3b2lmZW9SY2IzS2hHbE5uMkJNUzRtNXNkMXpWRlFiSXg1b0Etd1JRS1JvUVNBYjZfSDV1YmhHYzNHRmFKVFVNWUFOclJGMVRQTWtqYnhWamVB?oc=5"
+},
+{
+"title": "MXCO Menú de Oro 2026 – meny, pris och bokning",
+"source": "HurBra.se",
+"date": "2026-11-24",
+"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hMG5SQzFpRGtEQVhTc0tGYkFQRlVaQWV1cE0tNm15Znk0Tk83ZmI1Vl9fNDZNcTNPZ01iNWw2UjMzSjNYTDlfckxPTEJET3VDa1E?oc=5"
+}
+],
+"m30": 2,
+"m120": 2,
+"msrc": 2,
+"trending": true,
+"score": 58,
+"id": "mxco"
+},
+{
 "name": "Hantverket",
 "cat": "middag",
 "price": 3,
@@ -2935,7 +2973,7 @@
 "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRVF6Y3NtYndONlRjVGxRdExWNncwd1c3aHVvNVdpSzlmVWJqaHg1a3BLVmROam9jbGdSVTBfQjVhbjltVVZtdmtIRXllTS1nWFA2QXZFTUZ3dDgwTEQ1bU5aaXFqeVlFd190N3lnLTh6bGpialhBZ0VadHdManNZOXJZVQ?oc=5"
 }
 ],
-"m30": 1,
+"m30": 0,
 "m120": 1,
 "msrc": 1,
 "trending": false,
@@ -2973,38 +3011,6 @@
 "trending": false,
 "score": 41,
 "id": "maison-d-alsace"
-},
-{
-"name": "MXCO",
-"cat": "middag",
-"price": 3,
-"price_src": "Uppskattat",
-"addr": "Klarabergsviadukten 70",
-"area": "City",
-"blurb": "Prisad i Mexiko och utsedd till en av världens främsta mexikanska restauranger (nov 2026).",
-"sources": [],
-"status": null,
-"note": "",
-"price_est": true,
-"aliases": [],
-"lat": 59.3311805,
-"lon": 18.0571328,
-"loc": "adress",
-"web": "",
-"news": [
-{
-"title": "Efter bara två år – nu prisas MXCO i Mexiko",
-"source": "RS & FastFood",
-"date": "2026-12-01",
-"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcFlzcHZNc1U5SGNXWVRZYVBZRWdMX1QzQlNTTm5zby1QaXhVZXJXTlc2ekFfTC1KSDRaXzB3b2lmZW9SY2IzS2hHbE5uMkJNUzRtNXNkMXpWRlFiSXg1b0Etd1JRS1JvUVNBYjZfSDV1YmhHYzNHRmFKVFVNWUFOclJGMVRQTWtqYnhWamVB?oc=5"
-}
-],
-"m30": 1,
-"m120": 1,
-"msrc": 1,
-"trending": false,
-"score": 41,
-"id": "mxco"
 },
 {
 "name": "Ted",
