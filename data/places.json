@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21",
+"updated": "2026-12-22",
 "cats": {
 "street": "Streetfood",
 "cafe": "Café & bageri",
@@ -42,6 +42,12 @@
 "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNallIa0ZyUzFveEExWUlwRFY3eE8ydi14UW52ZDVJeXI1UWNuaG9XYTBuNjExZjd4NDFnNGlyeW5qeG5oSnBsNEFxVTMwdEtxd0pfYkEzZ2FSaWl0MHg4WS1FeUJ2T2Fnd1V5UnhkYnptX0ZqMzJ6S3R4MFQ2cEpSYm1MVEpDcjl5VEx3RHdLd3ZzTnc3UFE?oc=5"
 },
 {
+"title": "Efter sex år lämnar kockduon Aira – nu väntar ett nytt kapitel",
+"source": "Börskollen",
+"date": "2026-11-20",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSnRtQVlWamZvdDM0VkNLRGsyQUIzQjRoVnNCdlFRZ2x0R1g0THdTZzlxN2VONUk0WjVNWF9mSWxfSXRzRmI5cXZkOXN3VEU4MTh0R1BjRER6QzdmcEpqYjVyOFI2em95LW1panNybHNmSUQ5Sk1YTXJweHN0cHNiTDJLZS1CZFNy?oc=5"
+},
+{
 "title": "Tommy Myllymäki och Pi Le lämnar restaurangen ”Aira”",
 "source": "Svenska Dagbladet",
 "date": "2026-11-19",
@@ -61,8 +67,8 @@
 }
 ],
 "m30": 0,
-"m120": 4,
-"msrc": 4,
+"m120": 5,
+"msrc": 5,
 "trending": false,
 "score": 100,
 "id": "aira"
@@ -110,7 +116,7 @@
 "m120": 2,
 "msrc": 2,
 "trending": true,
-"score": 90,
+"score": 84,
 "id": "ett-hem"
 },
 {
@@ -162,7 +168,7 @@
 "m120": 3,
 "msrc": 3,
 "trending": false,
-"score": 90,
+"score": 84,
 "id": "liv"
 },
 {
@@ -208,7 +214,7 @@
 "m120": 2,
 "msrc": 2,
 "trending": true,
-"score": 90,
+"score": 84,
 "id": "la-neta"
 },
 {
@@ -248,7 +254,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 89,
+"score": 83,
 "id": "pom-friterie"
 },
 {
@@ -300,7 +306,7 @@
 "m120": 3,
 "msrc": 3,
 "trending": false,
-"score": 87,
+"score": 80,
 "id": "lennart-och-bror-fisk"
 },
 {
@@ -340,7 +346,7 @@
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 82,
+"score": 76,
 "id": "ruth"
 },
 {
@@ -386,7 +392,7 @@
 "m120": 2,
 "msrc": 2,
 "trending": true,
-"score": 76,
+"score": 71,
 "id": "teatergrillen"
 },
 {
@@ -426,7 +432,7 @@
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 75,
+"score": 70,
 "id": "gondolen"
 },
 {
@@ -468,7 +474,7 @@
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 74,
+"score": 69,
 "id": "coco-och-carmen"
 },
 {
@@ -514,7 +520,7 @@
 "m120": 2,
 "msrc": 1,
 "trending": false,
-"score": 74,
+"score": 68,
 "id": "ekstedt"
 },
 {
@@ -560,7 +566,7 @@
 "m120": 2,
 "msrc": 1,
 "trending": false,
-"score": 74,
+"score": 68,
 "id": "operakallaren"
 },
 {
@@ -593,7 +599,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 71,
+"score": 65,
 "id": "bar-agrikultur"
 },
 {
@@ -628,7 +634,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 71,
+"score": 65,
 "id": "amida-kolgrill"
 },
 {
@@ -661,7 +667,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 71,
+"score": 65,
 "id": "misshumasshu"
 },
 {
@@ -694,7 +700,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 71,
+"score": 65,
 "id": "800-grader-slice-shop"
 },
 {
@@ -734,7 +740,7 @@
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 71,
+"score": 65,
 "id": "ergo"
 },
 {
@@ -778,7 +784,7 @@
 "m120": 3,
 "msrc": 3,
 "trending": false,
-"score": 71,
+"score": 65,
 "id": "emberlin"
 },
 {
@@ -811,7 +817,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 70,
+"score": 64,
 "id": "bageri-slipen"
 },
 {
@@ -844,7 +850,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 70,
+"score": 64,
 "id": "falafelbaren"
 },
 {
@@ -877,7 +883,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 70,
+"score": 64,
 "id": "kalf-och-hansen"
 },
 {
@@ -910,7 +916,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 68,
+"score": 63,
 "id": "miyakodori"
 },
 {
@@ -943,7 +949,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 68,
+"score": 63,
 "id": "ta-ameya"
 },
 {
@@ -976,7 +982,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 68,
+"score": 63,
 "id": "svedjan-bageri"
 },
 {
@@ -1009,7 +1015,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 68,
+"score": 63,
 "id": "soppteatern"
 },
 {
@@ -1042,7 +1048,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 68,
+"score": 63,
 "id": "hasselson"
 },
 {
@@ -1075,7 +1081,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 67,
+"score": 62,
 "id": "surfers"
 },
 {
@@ -1108,7 +1114,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 67,
+"score": 62,
 "id": "brunos-korvbar"
 },
 {
@@ -1141,7 +1147,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 67,
+"score": 62,
 "id": "bullar-och-brod"
 },
 {
@@ -1174,7 +1180,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 67,
+"score": 62,
 "id": "haga-bottega"
 },
 {
@@ -1207,7 +1213,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 67,
+"score": 62,
 "id": "amo"
 },
 {
@@ -1240,7 +1246,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 66,
+"score": 61,
 "id": "babette"
 },
 {
@@ -1273,7 +1279,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 66,
+"score": 61,
 "id": "bird"
 },
 {
@@ -1308,7 +1314,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 66,
+"score": 61,
 "id": "mellqvist-kaffebar"
 },
 {
@@ -1341,7 +1347,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 66,
+"score": 61,
 "id": "sundevich"
 },
 {
@@ -1374,7 +1380,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 65,
+"score": 60,
 "id": "petri"
 },
 {
@@ -1414,7 +1420,7 @@
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 65,
+"score": 60,
 "id": "farang"
 },
 {
@@ -1447,7 +1453,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 65,
+"score": 60,
 "id": "mormors-dumplings"
 },
 {
@@ -1480,7 +1486,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 65,
+"score": 60,
 "id": "drop-coffee"
 },
 {
@@ -1513,7 +1519,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 65,
+"score": 60,
 "id": "cucina-povera"
 },
 {
@@ -1546,7 +1552,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 65,
+"score": 60,
 "id": "viet-kitchen"
 },
 {
@@ -1579,7 +1585,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 63,
+"score": 59,
 "id": "bord"
 },
 {
@@ -1612,7 +1618,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 63,
+"score": 59,
 "id": "cong"
 },
 {
@@ -1645,7 +1651,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 63,
+"score": 59,
 "id": "eken"
 },
 {
@@ -1678,7 +1684,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 63,
+"score": 59,
 "id": "xulo"
 },
 {
@@ -1711,7 +1717,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 62,
+"score": 57,
 "id": "leijontornet"
 },
 {
@@ -1744,7 +1750,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 62,
+"score": 57,
 "id": "sandhaxan"
 },
 {
@@ -1777,7 +1783,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 62,
+"score": 57,
 "id": "sempre"
 },
 {
@@ -1810,7 +1816,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 62,
+"score": 57,
 "id": "omnipollos-hatt"
 },
 {
@@ -1843,7 +1849,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 61,
+"score": 56,
 "id": "ag"
 },
 {
@@ -1876,7 +1882,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 61,
+"score": 56,
 "id": "a-b-cafe"
 },
 {
@@ -1909,7 +1915,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 61,
+"score": 56,
 "id": "restaurang-dagmar"
 },
 {
@@ -1942,7 +1948,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 59,
+"score": 55,
 "id": "tosto"
 },
 {
@@ -1975,7 +1981,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 59,
+"score": 55,
 "id": "savoj"
 },
 {
@@ -2008,7 +2014,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 59,
+"score": 55,
 "id": "pataka"
 },
 {
@@ -2041,7 +2047,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 58,
+"score": 53,
 "id": "bistro-zissou"
 },
 {
@@ -2074,7 +2080,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 58,
+"score": 53,
 "id": "k25"
 },
 {
@@ -2107,7 +2113,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 58,
+"score": 53,
 "id": "mahalo"
 },
 {
@@ -2140,7 +2146,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 58,
+"score": 53,
 "id": "dashi"
 },
 {
@@ -2176,7 +2182,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 58,
+"score": 53,
 "id": "adam-albin"
 },
 {
@@ -2209,7 +2215,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 58,
+"score": 53,
 "id": "sushi-sho"
 },
 {
@@ -2242,7 +2248,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 58,
+"score": 53,
 "id": "nour"
 },
 {
@@ -2275,7 +2281,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 58,
+"score": 53,
 "id": "seafood-gastro"
 },
 {
@@ -2308,7 +2314,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 58,
+"score": 53,
 "id": "etoile"
 },
 {
@@ -2341,7 +2347,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 58,
+"score": 53,
 "id": "celeste"
 },
 {
@@ -2379,7 +2385,7 @@
 "m120": 2,
 "msrc": 2,
 "trending": true,
-"score": 58,
+"score": 53,
 "id": "mxco"
 },
 {
@@ -2417,7 +2423,7 @@
 "m120": 2,
 "msrc": 2,
 "trending": false,
-"score": 58,
+"score": 53,
 "id": "hantverket"
 },
 {
@@ -2450,7 +2456,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 56,
+"score": 52,
 "id": "m-o-a-s"
 },
 {
@@ -2483,7 +2489,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 56,
+"score": 52,
 "id": "creme-nybrogatan"
 },
 {
@@ -2516,7 +2522,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 55,
+"score": 51,
 "id": "nektar"
 },
 {
@@ -2549,7 +2555,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 55,
+"score": 51,
 "id": "mamawolf"
 },
 {
@@ -2582,7 +2588,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 55,
+"score": 51,
 "id": "k-markt-garnisonen"
 },
 {
@@ -2615,7 +2621,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 53,
+"score": 49,
 "id": "lilla-ego"
 },
 {
@@ -2648,7 +2654,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 53,
+"score": 49,
 "id": "fomo"
 },
 {
@@ -2681,7 +2687,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 52,
+"score": 48,
 "id": "mancini"
 },
 {
@@ -2714,7 +2720,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 52,
+"score": 48,
 "id": "indian-street-food-och-co"
 },
 {
@@ -2747,7 +2753,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 50,
+"score": 46,
 "id": "thongwiset"
 },
 {
@@ -2780,7 +2786,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 50,
+"score": 46,
 "id": "gaia-matbar"
 },
 {
@@ -2813,7 +2819,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 50,
+"score": 46,
 "id": "bar-ottocento"
 },
 {
@@ -2846,7 +2852,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 50,
+"score": 46,
 "id": "animo"
 },
 {
@@ -2879,7 +2885,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 50,
+"score": 46,
 "id": "pa-och-co"
 },
 {
@@ -2912,7 +2918,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 50,
+"score": 46,
 "id": "landbyska-verket"
 },
 {
@@ -2945,7 +2951,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 50,
+"score": 46,
 "id": "bistrot-paname"
 },
 {
@@ -2977,7 +2983,7 @@
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 41,
+"score": 38,
 "id": "non-grata"
 },
 {
@@ -3009,7 +3015,7 @@
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 41,
+"score": 38,
 "id": "maison-d-alsace"
 },
 {
@@ -3041,7 +3047,7 @@
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 41,
+"score": 38,
 "id": "ted"
 },
 {
