@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24",
+"updated": "2026-12-25",
 "cats": {
 "street": "Streetfood",
 "cafe": "Café & bageri",
@@ -55,7 +55,7 @@
 },
 {
 "title": "Kockduon lämnar stjärnkrogen Aira",
-"source": "Dagens industri",
+"source": "DI",
 "date": "2026-11-19",
 "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOdUp1VGxfTF81enNRXzN4VTZhV0dUV0Q0MmprMGp6aURvUF9yNDBFZzJrNUFoaGxJbFh3QkY2UTRMdm5BWFNCZ3VIMjVCQXlMZlVoWU1vbU13bTVVVUhwYzNZTG8zMTFRZEduMA?oc=5"
 },
@@ -308,46 +308,6 @@
 "trending": false,
 "score": 80,
 "id": "lennart-och-bror-fisk"
-},
-{
-"name": "Ruth",
-"cat": "cafe",
-"price": 1,
-"price_src": "",
-"addr": "Surbrunnsgatan 38",
-"area": "Vasastan",
-"blurb": "",
-"sources": [
-{
-"kind": "lista",
-"source": "Time Out",
-"label": "Bästa frukostställena – plats 1",
-"rank": 1,
-"url": "https://www.timeout.com/sv/stockholm/restauranger/stockholms-basta-frukoststallen"
-}
-],
-"status": null,
-"note": "",
-"price_est": true,
-"aliases": [],
-"lat": 59.3452729,
-"lon": 18.0566929,
-"loc": "adress",
-"web": "",
-"news": [
-{
-"title": "Hotel Ruth och Hotel Frantz tilldelas för andra året i rad Guide Michelins exklusiva Michelin Keys",
-"source": "Mynewsdesk",
-"date": "2026-10-23",
-"link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNaUt1WFBWdGVtWFdoUTR3VHFIM29JdF81WlFHY042ajJ3SXJZeWxoRGdkc2FxMTVtQUNZSVdXenJGVkI5R2hkT3RYMnZndFlKQm9MVHJjeDFLNnVjVGZ6OGRZR09sVzFDZG4tWW5RWVRkYXc0aGpnaDhncktweGJyUGtTV1pIQ1VYcl9ON3hGTkxBQjVPZWtsSlRRdVJucUdodTg2amRqNkhCNF9JRnl1OHpJSmVCZ1kwMjZvOHBDWGRORzFyMk50RlM5U2hOdXFOemVkbWlHWnJqQ1BKOENnc0dSdHNLZ1dfZHRnZkRXOVhOR2lyU0tV?oc=5"
-}
-],
-"m30": 0,
-"m120": 1,
-"msrc": 1,
-"trending": false,
-"score": 76,
-"id": "ruth"
 },
 {
 "name": "Teatergrillen",
@@ -638,6 +598,39 @@
 "id": "amida-kolgrill"
 },
 {
+"name": "Ruth",
+"cat": "cafe",
+"price": 1,
+"price_src": "",
+"addr": "Surbrunnsgatan 38",
+"area": "Vasastan",
+"blurb": "",
+"sources": [
+{
+"kind": "lista",
+"source": "Time Out",
+"label": "Bästa frukostställena – plats 1",
+"rank": 1,
+"url": "https://www.timeout.com/sv/stockholm/restauranger/stockholms-basta-frukoststallen"
+}
+],
+"status": null,
+"note": "",
+"price_est": true,
+"aliases": [],
+"lat": 59.3452729,
+"lon": 18.0566929,
+"loc": "adress",
+"web": "",
+"news": [],
+"m30": 0,
+"m120": 0,
+"msrc": 0,
+"trending": false,
+"score": 65,
+"id": "ruth"
+},
+{
 "name": "Misshumasshu",
 "cat": "lunch",
 "price": 1,
@@ -786,6 +779,50 @@
 "trending": false,
 "score": 65,
 "id": "emberlin"
+},
+{
+"name": "Hantverket",
+"cat": "middag",
+"price": 3,
+"price_src": "Ca 600–700 kr per person",
+"addr": "",
+"area": "Östermalm",
+"blurb": "",
+"sources": [],
+"status": "want",
+"note": "",
+"price_est": false,
+"aliases": [],
+"lat": 59.341473,
+"lon": 18.07678,
+"loc": "osm",
+"web": "https://www.restauranghantverket.se",
+"news": [
+{
+"title": "Hantverket tar plats i vinterns mode Frida Zetterström",
+"source": "TV4 Nyheterna",
+"date": "2026-11-26",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNEdrZmdJdVVMX3JubzhZX2hvNnVnSzBLYlp2N00ybVFhd2hTSnM4T0N2bWRTNlpsQlp3Y2ppalNWWE52dGZwNnRuSGZuOXJLRldtUzN0RjN5bXp1dmI0YnFCc1p1NDVGbUtjQXNkbUM3bUFEdjJyVHhWM1NwVjFCNjhkcUFobk5GY2RhYjVXRQ?oc=5"
+},
+{
+"title": "Restaurang Hantverket: Historia, Meny & Recensioner",
+"source": "Znaki FM",
+"date": "2026-10-11",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DTDh1TEh3V3hqVnc2aDVMNVFiWEVTOEhSOFZnTWFScGpLZzI2bXhmRmpEbTFaMEotOWFtZko3SUF4TVZCbWtvTXlmanpmZzE3TlpKTWlXa3F3aW80Q0E?oc=5"
+},
+{
+"title": "Restaurang Hantverket öppnar cocktailbar i sitt eget bageri",
+"source": "Time Out Worldwide",
+"date": "2026-09-04",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWVNzSE80LXk5Um5JRm5WOFdIOEdiN2gzeXJseXYteGJOU0pMNjdKME5uWXZLamQ1SEJzYWctRG1tR0RSTXBpZ0NPV3VRZXpyd1JNRnVGSWc4UHJtOVZXd3hOOU1Tb1AzWXZOZ0Z1Nm1LR0ZzYVZtVHdEQ0ZKcUZMX0xKMGhKYXItaGRCakZQVGhDUnNkQ0oxeHhB?oc=5"
+}
+],
+"m30": 1,
+"m120": 3,
+"msrc": 3,
+"trending": false,
+"score": 65,
+"id": "hantverket"
 },
 {
 "name": "Bageri Slipen",
@@ -2381,50 +2418,12 @@
 "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hMG5SQzFpRGtEQVhTc0tGYkFQRlVaQWV1cE0tNm15Znk0Tk83ZmI1Vl9fNDZNcTNPZ01iNWw2UjMzSjNYTDlfckxPTEJET3VDa1E?oc=5"
 }
 ],
-"m30": 2,
-"m120": 2,
-"msrc": 2,
-"trending": true,
-"score": 53,
-"id": "mxco"
-},
-{
-"name": "Hantverket",
-"cat": "middag",
-"price": 3,
-"price_src": "Ca 600–700 kr per person",
-"addr": "",
-"area": "Östermalm",
-"blurb": "",
-"sources": [],
-"status": "want",
-"note": "",
-"price_est": false,
-"aliases": [],
-"lat": 59.341473,
-"lon": 18.07678,
-"loc": "osm",
-"web": "https://www.restauranghantverket.se",
-"news": [
-{
-"title": "Restaurang Hantverket: Historia, Meny & Recensioner",
-"source": "Znaki FM",
-"date": "2026-10-11",
-"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DTDh1TEh3V3hqVnc2aDVMNVFiWEVTOEhSOFZnTWFScGpLZzI2bXhmRmpEbTFaMEotOWFtZko3SUF4TVZCbWtvTXlmanpmZzE3TlpKTWlXa3F3aW80Q0E?oc=5"
-},
-{
-"title": "Restaurang Hantverket öppnar cocktailbar i sitt eget bageri",
-"source": "Time Out Worldwide",
-"date": "2026-09-04",
-"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWVNzSE80LXk5Um5JRm5WOFdIOEdiN2gzeXJseXYteGJOU0pMNjdKME5uWXZLamQ1SEJzYWctRG1tR0RSTXBpZ0NPV3VRZXpyd1JNRnVGSWc4UHJtOVZXd3hOOU1Tb1AzWXZOZ0Z1Nm1LR0ZzYVZtVHdEQ0ZKcUZMX0xKMGhKYXItaGRCakZQVGhDUnNkQ0oxeHhB?oc=5"
-}
-],
-"m30": 0,
+"m30": 1,
 "m120": 2,
 "msrc": 2,
 "trending": false,
 "score": 53,
-"id": "hantverket"
+"id": "mxco"
 },
 {
 "name": "M.O.A.S",
@@ -3019,38 +3018,6 @@
 "id": "maison-d-alsace"
 },
 {
-"name": "Ted",
-"cat": "middag",
-"price": 2,
-"price_src": "Lunch ca 150 kr, helgbrunch ca 170 kr (Novacircle)",
-"addr": "",
-"area": "Östermalm",
-"blurb": "",
-"sources": [],
-"status": "want",
-"note": "",
-"price_est": false,
-"aliases": [],
-"lat": 59.337953,
-"lon": 18.077367,
-"loc": "osm",
-"web": "https://www.restaurangted.se/",
-"news": [
-{
-"title": "Ted Gärdestad en stjärna på stränginstrument",
-"source": "TV4 Nyheterna",
-"date": "2026-12-02",
-"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLTNkQTZEbkk1ZkVXMEM2dDdvbjhYcjdGTUZXMFdWNTNPNTUtNHBqa1hUbTZKRHcwTGFkYzE1MGNPSU5FUGlScWlXTk9Rem1kZVFONi1SM3ZsTF9sNDN4bUFETTFCUGxlRVBiQzc3RVhZRWM1UHBvZHVVMGxOQzJjelFkMVY3Qkxq?oc=5"
-}
-],
-"m30": 1,
-"m120": 1,
-"msrc": 1,
-"trending": false,
-"score": 38,
-"id": "ted"
-},
-{
 "name": "Kafé Söder",
 "cat": "cafe",
 "price": 1,
@@ -3151,6 +3118,31 @@
 "trending": false,
 "score": 0,
 "id": "kanon"
+},
+{
+"name": "Ted",
+"cat": "middag",
+"price": 2,
+"price_src": "Lunch ca 150 kr, helgbrunch ca 170 kr (Novacircle)",
+"addr": "",
+"area": "Östermalm",
+"blurb": "",
+"sources": [],
+"status": "want",
+"note": "",
+"price_est": false,
+"aliases": [],
+"lat": 59.337953,
+"lon": 18.077367,
+"loc": "osm",
+"web": "https://www.restaurangted.se/",
+"news": [],
+"m30": 0,
+"m120": 0,
+"msrc": 0,
+"trending": false,
+"score": 0,
+"id": "ted"
 },
 {
 "name": "Bar Nîmes",
