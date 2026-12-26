@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25",
+"updated": "2026-12-26",
 "cats": {
 "street": "Streetfood",
 "cafe": "Café & bageri",
@@ -42,12 +42,6 @@
 "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNallIa0ZyUzFveEExWUlwRFY3eE8ydi14UW52ZDVJeXI1UWNuaG9XYTBuNjExZjd4NDFnNGlyeW5qeG5oSnBsNEFxVTMwdEtxd0pfYkEzZ2FSaWl0MHg4WS1FeUJ2T2Fnd1V5UnhkYnptX0ZqMzJ6S3R4MFQ2cEpSYm1MVEpDcjl5VEx3RHdLd3ZzTnc3UFE?oc=5"
 },
 {
-"title": "Efter sex år lämnar kockduon Aira – nu väntar ett nytt kapitel",
-"source": "Börskollen",
-"date": "2026-11-20",
-"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSnRtQVlWamZvdDM0VkNLRGsyQUIzQjRoVnNCdlFRZ2x0R1g0THdTZzlxN2VONUk0WjVNWF9mSWxfSXRzRmI5cXZkOXN3VEU4MTh0R1BjRER6QzdmcEpqYjVyOFI2em95LW1panNybHNmSUQ5Sk1YTXJweHN0cHNiTDJLZS1CZFNy?oc=5"
-},
-{
 "title": "Tommy Myllymäki och Pi Le lämnar restaurangen ”Aira”",
 "source": "Svenska Dagbladet",
 "date": "2026-11-19",
@@ -67,8 +61,8 @@
 }
 ],
 "m30": 0,
-"m120": 5,
-"msrc": 5,
+"m120": 4,
+"msrc": 4,
 "trending": false,
 "score": 100,
 "id": "aira"
@@ -116,7 +110,7 @@
 "m120": 2,
 "msrc": 2,
 "trending": true,
-"score": 84,
+"score": 90,
 "id": "ett-hem"
 },
 {
@@ -168,7 +162,7 @@
 "m120": 3,
 "msrc": 3,
 "trending": false,
-"score": 84,
+"score": 90,
 "id": "liv"
 },
 {
@@ -214,7 +208,7 @@
 "m120": 2,
 "msrc": 2,
 "trending": true,
-"score": 84,
+"score": 90,
 "id": "la-neta"
 },
 {
@@ -254,7 +248,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 83,
+"score": 89,
 "id": "pom-friterie"
 },
 {
@@ -306,7 +300,7 @@
 "m120": 3,
 "msrc": 3,
 "trending": false,
-"score": 80,
+"score": 87,
 "id": "lennart-och-bror-fisk"
 },
 {
@@ -352,7 +346,7 @@
 "m120": 2,
 "msrc": 2,
 "trending": true,
-"score": 71,
+"score": 76,
 "id": "teatergrillen"
 },
 {
@@ -392,7 +386,7 @@
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 70,
+"score": 75,
 "id": "gondolen"
 },
 {
@@ -434,7 +428,7 @@
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 69,
+"score": 74,
 "id": "coco-och-carmen"
 },
 {
@@ -480,7 +474,7 @@
 "m120": 2,
 "msrc": 1,
 "trending": false,
-"score": 68,
+"score": 74,
 "id": "ekstedt"
 },
 {
@@ -526,7 +520,7 @@
 "m120": 2,
 "msrc": 1,
 "trending": false,
-"score": 68,
+"score": 74,
 "id": "operakallaren"
 },
 {
@@ -559,7 +553,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 65,
+"score": 71,
 "id": "bar-agrikultur"
 },
 {
@@ -594,7 +588,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 65,
+"score": 71,
 "id": "amida-kolgrill"
 },
 {
@@ -627,7 +621,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 65,
+"score": 71,
 "id": "ruth"
 },
 {
@@ -660,7 +654,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 65,
+"score": 71,
 "id": "misshumasshu"
 },
 {
@@ -693,7 +687,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 65,
+"score": 71,
 "id": "800-grader-slice-shop"
 },
 {
@@ -733,7 +727,7 @@
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 65,
+"score": 71,
 "id": "ergo"
 },
 {
@@ -777,52 +771,8 @@
 "m120": 3,
 "msrc": 3,
 "trending": false,
-"score": 65,
+"score": 71,
 "id": "emberlin"
-},
-{
-"name": "Hantverket",
-"cat": "middag",
-"price": 3,
-"price_src": "Ca 600–700 kr per person",
-"addr": "",
-"area": "Östermalm",
-"blurb": "",
-"sources": [],
-"status": "want",
-"note": "",
-"price_est": false,
-"aliases": [],
-"lat": 59.341473,
-"lon": 18.07678,
-"loc": "osm",
-"web": "https://www.restauranghantverket.se",
-"news": [
-{
-"title": "Hantverket tar plats i vinterns mode Frida Zetterström",
-"source": "TV4 Nyheterna",
-"date": "2026-11-26",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNEdrZmdJdVVMX3JubzhZX2hvNnVnSzBLYlp2N00ybVFhd2hTSnM4T0N2bWRTNlpsQlp3Y2ppalNWWE52dGZwNnRuSGZuOXJLRldtUzN0RjN5bXp1dmI0YnFCc1p1NDVGbUtjQXNkbUM3bUFEdjJyVHhWM1NwVjFCNjhkcUFobk5GY2RhYjVXRQ?oc=5"
-},
-{
-"title": "Restaurang Hantverket: Historia, Meny & Recensioner",
-"source": "Znaki FM",
-"date": "2026-10-11",
-"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DTDh1TEh3V3hqVnc2aDVMNVFiWEVTOEhSOFZnTWFScGpLZzI2bXhmRmpEbTFaMEotOWFtZko3SUF4TVZCbWtvTXlmanpmZzE3TlpKTWlXa3F3aW80Q0E?oc=5"
-},
-{
-"title": "Restaurang Hantverket öppnar cocktailbar i sitt eget bageri",
-"source": "Time Out Worldwide",
-"date": "2026-09-04",
-"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWVNzSE80LXk5Um5JRm5WOFdIOEdiN2gzeXJseXYteGJOU0pMNjdKME5uWXZLamQ1SEJzYWctRG1tR0RSTXBpZ0NPV3VRZXpyd1JNRnVGSWc4UHJtOVZXd3hOOU1Tb1AzWXZOZ0Z1Nm1LR0ZzYVZtVHdEQ0ZKcUZMX0xKMGhKYXItaGRCakZQVGhDUnNkQ0oxeHhB?oc=5"
-}
-],
-"m30": 1,
-"m120": 3,
-"msrc": 3,
-"trending": false,
-"score": 65,
-"id": "hantverket"
 },
 {
 "name": "Bageri Slipen",
@@ -854,7 +804,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 64,
+"score": 70,
 "id": "bageri-slipen"
 },
 {
@@ -887,7 +837,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 64,
+"score": 70,
 "id": "falafelbaren"
 },
 {
@@ -920,7 +870,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 64,
+"score": 70,
 "id": "kalf-och-hansen"
 },
 {
@@ -953,7 +903,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 63,
+"score": 68,
 "id": "miyakodori"
 },
 {
@@ -986,7 +936,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 63,
+"score": 68,
 "id": "ta-ameya"
 },
 {
@@ -1019,7 +969,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 63,
+"score": 68,
 "id": "svedjan-bageri"
 },
 {
@@ -1052,7 +1002,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 63,
+"score": 68,
 "id": "soppteatern"
 },
 {
@@ -1085,7 +1035,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 63,
+"score": 68,
 "id": "hasselson"
 },
 {
@@ -1118,7 +1068,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 62,
+"score": 67,
 "id": "surfers"
 },
 {
@@ -1151,7 +1101,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 62,
+"score": 67,
 "id": "brunos-korvbar"
 },
 {
@@ -1184,7 +1134,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 62,
+"score": 67,
 "id": "bullar-och-brod"
 },
 {
@@ -1217,7 +1167,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 62,
+"score": 67,
 "id": "haga-bottega"
 },
 {
@@ -1250,7 +1200,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 62,
+"score": 67,
 "id": "amo"
 },
 {
@@ -1283,7 +1233,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 61,
+"score": 66,
 "id": "babette"
 },
 {
@@ -1316,7 +1266,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 61,
+"score": 66,
 "id": "bird"
 },
 {
@@ -1351,7 +1301,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 61,
+"score": 66,
 "id": "mellqvist-kaffebar"
 },
 {
@@ -1384,7 +1334,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 61,
+"score": 66,
 "id": "sundevich"
 },
 {
@@ -1417,7 +1367,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 60,
+"score": 65,
 "id": "petri"
 },
 {
@@ -1457,7 +1407,7 @@
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 60,
+"score": 65,
 "id": "farang"
 },
 {
@@ -1490,7 +1440,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 60,
+"score": 65,
 "id": "mormors-dumplings"
 },
 {
@@ -1523,7 +1473,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 60,
+"score": 65,
 "id": "drop-coffee"
 },
 {
@@ -1556,7 +1506,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 60,
+"score": 65,
 "id": "cucina-povera"
 },
 {
@@ -1589,7 +1539,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 60,
+"score": 65,
 "id": "viet-kitchen"
 },
 {
@@ -1622,7 +1572,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 59,
+"score": 63,
 "id": "bord"
 },
 {
@@ -1655,7 +1605,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 59,
+"score": 63,
 "id": "cong"
 },
 {
@@ -1688,7 +1638,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 59,
+"score": 63,
 "id": "eken"
 },
 {
@@ -1721,7 +1671,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 59,
+"score": 63,
 "id": "xulo"
 },
 {
@@ -1754,7 +1704,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 57,
+"score": 62,
 "id": "leijontornet"
 },
 {
@@ -1787,7 +1737,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 57,
+"score": 62,
 "id": "sandhaxan"
 },
 {
@@ -1820,7 +1770,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 57,
+"score": 62,
 "id": "sempre"
 },
 {
@@ -1853,7 +1803,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 57,
+"score": 62,
 "id": "omnipollos-hatt"
 },
 {
@@ -1886,7 +1836,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 56,
+"score": 61,
 "id": "ag"
 },
 {
@@ -1919,7 +1869,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 56,
+"score": 61,
 "id": "a-b-cafe"
 },
 {
@@ -1952,7 +1902,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 56,
+"score": 61,
 "id": "restaurang-dagmar"
 },
 {
@@ -1985,7 +1935,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 55,
+"score": 59,
 "id": "tosto"
 },
 {
@@ -2018,7 +1968,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 55,
+"score": 59,
 "id": "savoj"
 },
 {
@@ -2051,7 +2001,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 55,
+"score": 59,
 "id": "pataka"
 },
 {
@@ -2084,7 +2034,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 53,
+"score": 58,
 "id": "bistro-zissou"
 },
 {
@@ -2117,7 +2067,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 53,
+"score": 58,
 "id": "k25"
 },
 {
@@ -2150,7 +2100,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 53,
+"score": 58,
 "id": "mahalo"
 },
 {
@@ -2183,7 +2133,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 53,
+"score": 58,
 "id": "dashi"
 },
 {
@@ -2219,7 +2169,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 53,
+"score": 58,
 "id": "adam-albin"
 },
 {
@@ -2252,7 +2202,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 53,
+"score": 58,
 "id": "sushi-sho"
 },
 {
@@ -2285,7 +2235,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 53,
+"score": 58,
 "id": "nour"
 },
 {
@@ -2318,7 +2268,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 53,
+"score": 58,
 "id": "seafood-gastro"
 },
 {
@@ -2351,7 +2301,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 53,
+"score": 58,
 "id": "etoile"
 },
 {
@@ -2384,7 +2334,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 53,
+"score": 58,
 "id": "celeste"
 },
 {
@@ -2422,8 +2372,46 @@
 "m120": 2,
 "msrc": 2,
 "trending": false,
-"score": 53,
+"score": 58,
 "id": "mxco"
+},
+{
+"name": "Hantverket",
+"cat": "middag",
+"price": 3,
+"price_src": "Ca 600–700 kr per person",
+"addr": "",
+"area": "Östermalm",
+"blurb": "",
+"sources": [],
+"status": "want",
+"note": "",
+"price_est": false,
+"aliases": [],
+"lat": 59.341473,
+"lon": 18.07678,
+"loc": "osm",
+"web": "https://www.restauranghantverket.se",
+"news": [
+{
+"title": "Restaurang Hantverket: Historia, Meny & Recensioner",
+"source": "Znaki FM",
+"date": "2026-10-11",
+"link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DTDh1TEh3V3hqVnc2aDVMNVFiWEVTOEhSOFZnTWFScGpLZzI2bXhmRmpEbTFaMEotOWFtZko3SUF4TVZCbWtvTXlmanpmZzE3TlpKTWlXa3F3aW80Q0E?oc=5"
+},
+{
+"title": "Restaurang Hantverket öppnar cocktailbar i sitt eget bageri",
+"source": "Time Out Worldwide",
+"date": "2026-09-04",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWVNzSE80LXk5Um5JRm5WOFdIOEdiN2gzeXJseXYteGJOU0pMNjdKME5uWXZLamQ1SEJzYWctRG1tR0RSTXBpZ0NPV3VRZXpyd1JNRnVGSWc4UHJtOVZXd3hOOU1Tb1AzWXZOZ0Z1Nm1LR0ZzYVZtVHdEQ0ZKcUZMX0xKMGhKYXItaGRCakZQVGhDUnNkQ0oxeHhB?oc=5"
+}
+],
+"m30": 0,
+"m120": 2,
+"msrc": 2,
+"trending": false,
+"score": 58,
+"id": "hantverket"
 },
 {
 "name": "M.O.A.S",
@@ -2455,7 +2443,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 52,
+"score": 56,
 "id": "m-o-a-s"
 },
 {
@@ -2488,7 +2476,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 52,
+"score": 56,
 "id": "creme-nybrogatan"
 },
 {
@@ -2521,7 +2509,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 51,
+"score": 55,
 "id": "nektar"
 },
 {
@@ -2554,7 +2542,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 51,
+"score": 55,
 "id": "mamawolf"
 },
 {
@@ -2587,7 +2575,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 51,
+"score": 55,
 "id": "k-markt-garnisonen"
 },
 {
@@ -2620,7 +2608,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 49,
+"score": 53,
 "id": "lilla-ego"
 },
 {
@@ -2653,7 +2641,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 49,
+"score": 53,
 "id": "fomo"
 },
 {
@@ -2686,7 +2674,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 48,
+"score": 52,
 "id": "mancini"
 },
 {
@@ -2719,7 +2707,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 48,
+"score": 52,
 "id": "indian-street-food-och-co"
 },
 {
@@ -2752,7 +2740,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 46,
+"score": 50,
 "id": "thongwiset"
 },
 {
@@ -2785,7 +2773,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 46,
+"score": 50,
 "id": "gaia-matbar"
 },
 {
@@ -2818,7 +2806,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 46,
+"score": 50,
 "id": "bar-ottocento"
 },
 {
@@ -2851,7 +2839,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 46,
+"score": 50,
 "id": "animo"
 },
 {
@@ -2884,7 +2872,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 46,
+"score": 50,
 "id": "pa-och-co"
 },
 {
@@ -2917,7 +2905,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 46,
+"score": 50,
 "id": "landbyska-verket"
 },
 {
@@ -2950,7 +2938,7 @@
 "m120": 0,
 "msrc": 0,
 "trending": false,
-"score": 46,
+"score": 50,
 "id": "bistrot-paname"
 },
 {
@@ -2982,7 +2970,7 @@
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 38,
+"score": 41,
 "id": "non-grata"
 },
 {
@@ -3014,7 +3002,7 @@
 "m120": 1,
 "msrc": 1,
 "trending": false,
-"score": 38,
+"score": 41,
 "id": "maison-d-alsace"
 },
 {
