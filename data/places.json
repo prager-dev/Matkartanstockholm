@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29",
+"updated": "2026-12-30",
 "cats": {
 "street": "Streetfood",
 "cafe": "Café & bageri",
@@ -394,6 +394,52 @@
 "trending": true,
 "score": 71,
 "id": "teatergrillen"
+},
+{
+"name": "Farang",
+"cat": "middag",
+"price": 3,
+"price_src": "Uppskattat",
+"addr": "",
+"area": "",
+"blurb": "Sydostasiatisk finkrog med tydliga thailändska influenser i gränslandet mellan Östermalm och Vasastan. Här är både interiören och smakerna lyxigt mättade, och den thailändska maten serveras med en ambitionsnivå långt över den klas",
+"sources": [
+{
+"kind": "lista",
+"source": "Time Out",
+"label": "25 bästa restaurangerna 2026 – plats 21",
+"rank": 21,
+"url": "https://www.timeout.com/sv/stockholm/restauranger/stockholms-basta-restauranger"
+}
+],
+"status": null,
+"note": "",
+"price_est": true,
+"aliases": [],
+"lat": 59.341688,
+"lon": 18.062474,
+"loc": "osm",
+"web": "https://farang.se/",
+"news": [
+{
+"title": "Farang: Vi är golvade redan vid andra förrätten, mums",
+"source": "Svenska Dagbladet",
+"date": "2026-12-29",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LVWF2NFB5cENOVVNaa0pqRUJ5VWZoZW4xZTJCSWl6dFIyN0w4N3hTTEVlM2ZxOG1VeldDV0loQWJxVEJDZFNCdXR0M3NYaG1IaTdqZkhIb1F0NUMtWThfX0RGNkVEbUswX0hDQnNQUExZYm11c0tUNFZfNTY?oc=5"
+},
+{
+"title": "Farang: Det sydostasiatiska succékonceptet gör ingen besviken",
+"source": "Dagens Nyheter",
+"date": "2026-10-23",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcms5Uk1vRU9VNWQyNmlPZUxoVklUWEJqLS1LSllIbGJEUC03eHRQUFJsWXdYUmJIRFBvcGFfQ2dFNWplc1M5SEhRbGZMaU03bnJncHhXckk5UlJoVGpzWkoxcUlJSTBnaG15N1F0ZFJoRkVSTjFKV20wOUtQSzByNFRneGVSQnJWeXFQQUhqYw?oc=5"
+}
+],
+"m30": 1,
+"m120": 2,
+"msrc": 2,
+"trending": false,
+"score": 71,
+"id": "farang"
 },
 {
 "name": "Coco & Carmen",
@@ -1342,46 +1388,6 @@
 "trending": false,
 "score": 60,
 "id": "petri"
-},
-{
-"name": "Farang",
-"cat": "middag",
-"price": 3,
-"price_src": "Uppskattat",
-"addr": "",
-"area": "",
-"blurb": "Sydostasiatisk finkrog med tydliga thailändska influenser i gränslandet mellan Östermalm och Vasastan. Här är både interiören och smakerna lyxigt mättade, och den thailändska maten serveras med en ambitionsnivå långt över den klas",
-"sources": [
-{
-"kind": "lista",
-"source": "Time Out",
-"label": "25 bästa restaurangerna 2026 – plats 21",
-"rank": 21,
-"url": "https://www.timeout.com/sv/stockholm/restauranger/stockholms-basta-restauranger"
-}
-],
-"status": null,
-"note": "",
-"price_est": true,
-"aliases": [],
-"lat": 59.341688,
-"lon": 18.062474,
-"loc": "osm",
-"web": "https://farang.se/",
-"news": [
-{
-"title": "Farang: Det sydostasiatiska succékonceptet gör ingen besviken",
-"source": "Dagens Nyheter",
-"date": "2026-10-23",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcms5Uk1vRU9VNWQyNmlPZUxoVklUWEJqLS1LSllIbGJEUC03eHRQUFJsWXdYUmJIRFBvcGFfQ2dFNWplc1M5SEhRbGZMaU03bnJncHhXckk5UlJoVGpzWkoxcUlJSTBnaG15N1F0ZFJoRkVSTjFKV20wOUtQSzByNFRneGVSQnJWeXFQQUhqYw?oc=5"
-}
-],
-"m30": 0,
-"m120": 1,
-"msrc": 1,
-"trending": false,
-"score": 60,
-"id": "farang"
 },
 {
 "name": "Mormors Dumplings",
