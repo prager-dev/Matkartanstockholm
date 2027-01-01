@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31",
+"updated": "2027-01-01",
 "cats": {
 "street": "Streetfood",
 "cafe": "Café & bageri",
@@ -55,7 +55,7 @@
 },
 {
 "title": "Kockduon lämnar stjärnkrogen Aira",
-"source": "DI",
+"source": "Dagens industri",
 "date": "2026-11-19",
 "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOdUp1VGxfTF81enNRXzN4VTZhV0dUV0Q0MmprMGp6aURvUF9yNDBFZzJrNUFoaGxJbFh3QkY2UTRMdm5BWFNCZ3VIMjVCQXlMZlVoWU1vbU13bTVVVUhwYzNZTG8zMTFRZEduMA?oc=5"
 },
@@ -2380,12 +2380,50 @@
 "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hMG5SQzFpRGtEQVhTc0tGYkFQRlVaQWV1cE0tNm15Znk0Tk83ZmI1Vl9fNDZNcTNPZ01iNWw2UjMzSjNYTDlfckxPTEJET3VDa1E?oc=5"
 }
 ],
-"m30": 1,
+"m30": 0,
 "m120": 2,
 "msrc": 2,
 "trending": false,
 "score": 53,
 "id": "mxco"
+},
+{
+"name": "Hantverket",
+"cat": "middag",
+"price": 3,
+"price_src": "Ca 600–700 kr per person",
+"addr": "",
+"area": "Östermalm",
+"blurb": "",
+"sources": [],
+"status": "want",
+"note": "",
+"price_est": false,
+"aliases": [],
+"lat": 59.341473,
+"lon": 18.07678,
+"loc": "osm",
+"web": "https://www.restauranghantverket.se",
+"news": [
+{
+"title": "Hantverket tar plats i vinterns mode Frida Zetterström",
+"source": "TV4 Nyheterna",
+"date": "2026-11-26",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNEdrZmdJdVVMX3JubzhZX2hvNnVnSzBLYlp2N00ybVFhd2hTSnM4T0N2bWRTNlpsQlp3Y2ppalNWWE52dGZwNnRuSGZuOXJLRldtUzN0RjN5bXp1dmI0YnFCc1p1NDVGbUtjQXNkbUM3bUFEdjJyVHhWM1NwVjFCNjhkcUFobk5GY2RhYjVXRQ?oc=5"
+},
+{
+"title": "Restaurang Hantverket öppnar cocktailbar i sitt eget bageri",
+"source": "Time Out Worldwide",
+"date": "2026-09-04",
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWVNzSE80LXk5Um5JRm5WOFdIOEdiN2gzeXJseXYteGJOU0pMNjdKME5uWXZLamQ1SEJzYWctRG1tR0RSTXBpZ0NPV3VRZXpyd1JNRnVGSWc4UHJtOVZXd3hOOU1Tb1AzWXZOZ0Z1Nm1LR0ZzYVZtVHdEQ0ZKcUZMX0xKMGhKYXItaGRCakZQVGhDUnNkQ0oxeHhB?oc=5"
+}
+],
+"m30": 0,
+"m120": 2,
+"msrc": 2,
+"trending": false,
+"score": 53,
+"id": "hantverket"
 },
 {
 "name": "M.O.A.S",
@@ -2978,38 +3016,6 @@
 "trending": false,
 "score": 38,
 "id": "maison-d-alsace"
-},
-{
-"name": "Hantverket",
-"cat": "middag",
-"price": 3,
-"price_src": "Ca 600–700 kr per person",
-"addr": "",
-"area": "Östermalm",
-"blurb": "",
-"sources": [],
-"status": "want",
-"note": "",
-"price_est": false,
-"aliases": [],
-"lat": 59.341473,
-"lon": 18.07678,
-"loc": "osm",
-"web": "https://www.restauranghantverket.se",
-"news": [
-{
-"title": "Restaurang Hantverket öppnar cocktailbar i sitt eget bageri",
-"source": "Time Out Worldwide",
-"date": "2026-09-04",
-"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWVNzSE80LXk5Um5JRm5WOFdIOEdiN2gzeXJseXYteGJOU0pMNjdKME5uWXZLamQ1SEJzYWctRG1tR0RSTXBpZ0NPV3VRZXpyd1JNRnVGSWc4UHJtOVZXd3hOOU1Tb1AzWXZOZ0Z1Nm1LR0ZzYVZtVHdEQ0ZKcUZMX0xKMGhKYXItaGRCakZQVGhDUnNkQ0oxeHhB?oc=5"
-}
-],
-"m30": 0,
-"m120": 1,
-"msrc": 1,
-"trending": false,
-"score": 38,
-"id": "hantverket"
 },
 {
 "name": "Kafé Söder",
