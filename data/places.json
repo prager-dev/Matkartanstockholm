@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01",
+"updated": "2027-01-02",
 "cats": {
 "street": "Streetfood",
 "cafe": "Café & bageri",
@@ -442,6 +442,46 @@
 "id": "farang"
 },
 {
+"name": "Gondolen",
+"cat": "lunch",
+"price": 3,
+"price_src": "Uppskattat – lunch ca 225 kr enligt Time Out, middag klart dyrare",
+"addr": "Stadsgården 6",
+"area": "",
+"blurb": "Suspended 33 meters above the ground in Slussen, the newly reimagined",
+"sources": [
+{
+"kind": "lista",
+"source": "Time Out",
+"label": "Bästa lunchställena – plats 7",
+"rank": 7,
+"url": "https://www.timeout.com/stockholm/restaurants/stockholms-best-lunch-restaurants"
+}
+],
+"status": null,
+"note": "",
+"price_est": true,
+"aliases": [],
+"lat": 59.31955,
+"lon": 18.073161,
+"loc": "osm",
+"web": "https://gondolen.se/",
+"news": [
+{
+"title": "Erik Lallerstedt hyllas med exklusiv meny på Gondolen",
+"source": "Cafe.se",
+"date": "2026-09-25",
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pWW00Wldjbk12MDBYaTgzak5nandfczNaQXdKTlBEWHE0UEVPZV94OElGc0dwbVJmaWlZcVA2ZGF1MUhxQVlKNjkyXzR6dUE0dWxtLVc1Nzhxc0xxMVhsZzg2UndQRmZ3TUUydUI3Wjhjd1M1Z0ZmNGdMRG9DaVE?oc=5"
+}
+],
+"m30": 0,
+"m120": 1,
+"msrc": 1,
+"trending": false,
+"score": 70,
+"id": "gondolen"
+},
+{
 "name": "Coco & Carmen",
 "cat": "middag",
 "price": 3,
@@ -471,7 +511,7 @@
 "news": [
 {
 "title": "Coco & Carmen imponerar efter krisen",
-"source": "DI",
+"source": "Dagens industri",
 "date": "2026-09-10",
 "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TZXRZdGNjR0NzQzVBbWQxRzFSY2stYUdXbjN2UmR3VEJjOGJHSHJmYUpnZjY3eW1wN0pFWlVTRy1fV0MzM2hUWkVPY19fb1h5V3pYZDVxeElod1NGeTZRcm9GdGxIWGFRb0xCU2lqLXB0SS1UcS1n?oc=5"
 }
@@ -1619,39 +1659,6 @@
 "trending": false,
 "score": 59,
 "id": "eken"
-},
-{
-"name": "Gondolen",
-"cat": "lunch",
-"price": 3,
-"price_src": "Uppskattat – lunch ca 225 kr enligt Time Out, middag klart dyrare",
-"addr": "Stadsgården 6",
-"area": "",
-"blurb": "Suspended 33 meters above the ground in Slussen, the newly reimagined",
-"sources": [
-{
-"kind": "lista",
-"source": "Time Out",
-"label": "Bästa lunchställena – plats 7",
-"rank": 7,
-"url": "https://www.timeout.com/stockholm/restaurants/stockholms-best-lunch-restaurants"
-}
-],
-"status": null,
-"note": "",
-"price_est": true,
-"aliases": [],
-"lat": 59.31955,
-"lon": 18.073161,
-"loc": "osm",
-"web": "https://gondolen.se/",
-"news": [],
-"m30": 0,
-"m120": 0,
-"msrc": 0,
-"trending": false,
-"score": 59,
-"id": "gondolen"
 },
 {
 "name": "Xulo",
